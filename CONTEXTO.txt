@@ -1,0 +1,185 @@
+NEWTONIA: CONTEXTO DEL PROYECTO
+Actualizado: 13 de diciembre de 2026
+Archivo interno. No publicar junto con el sitio: contiene rutas de tu disco.
+
+
+1. QUÉ ES
+
+Newtonia es un sitio de estudio de física universitaria, en español con
+opción de inglés. Parte de la plantilla FRSM 2.1 (base y colores). La portada
+abre con animaciones de Newton en pixel art y sigue con un prisma que reparte
+la luz en siete temas.
+
+Tiene tres entradas:
+  - Ingeniería: 10 módulos y 53 lecciones, en el orden de College Physics 2e.
+  - Física: 17 módulos y 126 lecciones, de métodos matemáticos a cuántica,
+    estado sólido y partículas.
+  - Laboratorios: 33 experimentos de los manuales del RUM
+    (17 de FISI 3173 y 16 de FISI 3174).
+
+
+2. EN QUÉ PUNTO ESTÁ
+
+Hecho:
+  - Estructura completa del sitio, con buscador, dos idiomas y vista de teléfono.
+  - Códigos de los cursos del RUM junto a los módulos.
+  - Una lección web completa: segunda ley de Newton, con simulador, ejemplo,
+    problemas y autoevaluación. Sirve para las dos versiones.
+  - 17 prácticas por tema de FISI 3151 (temas 18 a 34), con respuestas.
+
+Falta:
+  - Los documentos de teoría: no hay ninguno todavía.
+  - Las prácticas de los temas 1 a 17 de FISI 3151.
+  - Las prácticas de las lecciones de Newtonia que FISI 3151 no cubre.
+  - El resto de las lecciones web: hoy solo aparecen en el temario.
+  - Publicar el sitio.
+
+El detalle, tema por tema, está en CHECKLIST.md.
+
+
+3. DÓNDE ESTÁ CADA COSA
+
+Versión de trabajo:
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.3
+Versiones anteriores, se conservan sin cambios:
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.2
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia
+
+Archivos de la versión 1.3:
+  index.html                  portada: animaciones, prisma y las tres entradas
+  cursos.html                 módulos, lecciones, buscador y códigos del RUM
+  laboratorios.html           experimentos de Física I y II
+  404.html                    página de error con la animación del gato; sus
+                              enlaces salen de la raíz del sitio
+  mecanica.html               lista de lecciones de mecánica
+  mecanica-segunda-ley.html   lección modelo
+  css\newtonia.css            estilos propios, encima de los de FRSM
+  js\newtonia.js              progreso, selector de versión, buscador,
+                              animaciones de la portada y prisma
+  animaciones-newton\         15 animaciones: GIF, hojas PNG y código (fuente\).
+                              La portada usa las hojas PNG.
+  js\i18n.js                  cambio de idioma
+  js\sim-plano.js             simulador del plano inclinado
+  Seccionamiento.md           temario completo con los capítulos de cada libro
+  CHECKLIST.md                estado de teoría, práctica y respuestas por tema
+  CONTEXTO.txt                este archivo
+
+Repasos:
+  D:\ClaudeLand\02-Academico\Repasos-UPR6\FISI3151_Repasos
+Libros:
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Libros
+  D:\Order\01_Estudios\Libros
+  D:\Order\01_Estudios\Estado_Solido
+  D:\UPR\03_Investigacion\Biblioteca_Papers
+Manuales de laboratorio:
+  D:\UPR\01_Docencia\2024-25_S1\Catedra_24\Manual de Física 1.pdf
+  D:\Order\05_Backup_Celular_2025-11\SD\Lab101\Documents\Manual de experimentos fisica 2.pdf
+Ideas para el sitio (documento privado):
+  https://claude.ai/artifact/8Fn2vTcP8aLcLQLqZQuq9C
+
+
+4. DECISIONES TOMADAS
+
+  - Se mantienen la base y los colores de FRSM, y el prisma.
+  - El contenido se divide en dos versiones: Ingeniería (calcular y aplicar)
+    y Física (deducir y ver hasta dónde vale cada ley).
+  - College Physics es la base de la versión Ingeniería.
+  - Se quitaron de la portada la sección "Primera lección" y el botón
+    "Empezar con la segunda ley de Newton", y la segunda ley se quitó del
+    pie de página. La lección sigue enlazada desde las demás páginas.
+  - En la versión 1.2 el prisma tiene siete temas propios para cada versión,
+    con un selector Ingeniería / Física.
+  - En la versión 1.3 las animaciones de Newton ocupan el lugar del prisma en
+    la portada y van cambiando solas; el prisma con sus enlaces pasa a la
+    sección siguiente, "Elige tu tema".
+  - Los cambios nuevos se hacen en la versión 1.3.
+  - Sitio publicado: https://ckimper.github.io/newtonia/
+    Al cambiar un CSS o JS, subir también el número "?v=1.3" de los enlaces
+    en todas las páginas HTML, para que el navegador no use la copia vieja.
+  - Cada tema se llena en este orden: documento de teoría, práctica en PDF
+    y respuestas.
+
+
+5. REPASOS DE FISI 3151
+
+Prácticas por tema (18 a 34), 20 problemas cada una:
+  18-19  Energía
+  20-23  Momento lineal y choques
+  24-28  Rotación y movimiento circular
+  29-32  Fluidos
+  33-34  Gravitación, elasticidad y oscilaciones
+
+Prácticas mixtas:
+  Parte 1, unidades y vectores          22 problemas
+  Parte 2, mecánica y fluidos           22 problemas
+  Examen 3, temas 18 a 28               44 problemas
+  Examen final de laboratorio            9 preguntas de selección múltiple
+
+Las Partes 1 y 2 numeran sus temas del 1 al 10. Esa numeración no coincide
+con la de la serie por tema.
+
+La lista de temas 1 a 17 es provisional: se dedujo del orden habitual del
+curso, porque no se encontró el prontuario de FISI 3151.
+
+
+6. ESTILO DE LAS PRÁCTICAS ACTUALES
+
+  - LaTeX, tamaño carta, en español y con trato de usted.
+  - Encabezado con el curso, el tema y las secciones de Freedman et al.,
+    College Physics, 3.ª edición.
+  - Formulario del tema al inicio.
+  - 20 problemas: 7 básicos (verde), 7 intermedios (naranja) y 6 avanzados
+    (rojo). Los básicos suelen incluir una pregunta conceptual y los
+    avanzados, una demostración.
+  - Debajo de cada problema, las fórmulas necesarias.
+  - Las prácticas mixtas añaden un color por tema y figuras. Las Partes 1 y 2
+    tienen además incisos y un recuadro de "Desarrollo".
+  - Respuestas en hoja aparte, solo con el resultado final y 3 cifras
+    significativas, calculadas con Python.
+
+Archivos que se reutilizan:
+  comun\preambulo.tex           formato de las prácticas
+  compilar.ps1                  compila y copia los PDF a PDFs_Repasos
+  Respuestas\generar.py         crea la hoja de respuestas
+  Respuestas\util.py            formato de los números
+
+
+7. PROPUESTA PARA EL MATERIAL NUEVO (sin confirmar)
+
+Práctica: los 20 problemas por nivel y el formulario de la serie por tema,
+más el color, las figuras y los incisos de las prácticas mixtas.
+Usar siempre g = 9.8 m/s^2. Hoy la Parte 2 usa 9.808 y el laboratorio, 9.80.
+
+Documento de teoría, de 2 a 4 páginas por tema:
+  1. Qué pregunta responde el tema
+  2. Ideas fundamentales, con una figura
+  3. Cantidades, símbolos y unidades
+  4. Ecuaciones y cuándo vale cada una
+  5. Un ejemplo resuelto paso a paso
+  6. Errores comunes
+  7. Qué repasar antes y con qué tema sigue
+
+Carpetas para FISI 3151, junto a las actuales:
+  Teoria_por_Tema\TemaNN_Nombre\Teoria_TemaNN.tex
+  Practicas_por_Tema\TemaNN_Nombre\Repaso_TemaNN.tex
+  PDFs_Repasos\ para los PDF terminados
+
+
+8. POR RESOLVER
+
+  - Conseguir el prontuario de FISI 3151 y confirmar los temas 1 a 17.
+  - Decidir cómo se ofrecerán los PDF dentro del sitio.
+  - Escribir problemas y figuras propios, sin copiarlos de los libros.
+  - Antes de publicar, sacar la carpeta Libros de la versión anterior y no
+    subir los archivos internos (CONTEXTO, CHECKLIST y Seccionamiento).
+    De animaciones-newton solo hacen falta los PNG.
+  - No se ha revisado cómo se imprimen las lecciones web.
+
+
+9. CÓMO CONTINUAR
+
+  1. Abrir CHECKLIST.md y elegir el siguiente tema sin teoría.
+  2. Escribir su documento de teoría y después su práctica con respuestas.
+  3. Compilar y revisar el PDF página por página.
+  4. Marcar la casilla en CHECKLIST.md y actualizar este archivo si cambia
+     alguna decisión.

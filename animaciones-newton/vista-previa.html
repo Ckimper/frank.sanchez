@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Newton en pixel art</title>
+<style>
+body { margin: 0; padding: 32px 24px 60px; background: #252f2d; color: #dfe5e3; font: 16px/1.6 'Poppins', 'Segoe UI', sans-serif; }
+header { max-width: 1240px; margin: 0 auto 28px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; }
+h1 { margin: 0; color: #fff; font-size: 28px; }
+button { font: 600 16px inherit; font-family: inherit; padding: 10px 22px; border: 0; border-radius: 24px; background: #f5c729; color: #252f2d; cursor: pointer; }
+main { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 44px 32px; align-items: end; }
+figure { margin: 0; } h2 { margin: 14px 0 2px; font-size: 19px; color: #fff; } p { margin: 0; } small { color: #aab5b2; }
+/* cada hoja tiene 8 cuadros por fila; una animación recorre columnas y otra baja de fila; --e es la escala, siempre entera para que el píxel quede nítido */
+.sprite { --e: 3; width: calc(var(--w) * var(--e) * 1px); height: calc(var(--h) * var(--e) * 1px); background-size: calc(var(--w) * 8 * var(--e) * 1px) calc(var(--h) * var(--f) * var(--e) * 1px); image-rendering: pixelated; animation-name: columnas, filas; animation-iteration-count: infinite; }
+@keyframes columnas { to { background-position-x: calc(var(--w) * 8 * var(--e) * -1px); } }
+@keyframes filas { to { background-position-y: calc(var(--h) * var(--f) * var(--e) * -1px); } }
+@media (max-width: 480px) { .sprite { --e: 2; } }
+.quieto .sprite { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .sprite { animation-play-state: paused; } }
+.newton-manzana { --w: 128; --h: 112; --f: 8; animation-duration: 0.64s, 5.12s; animation-timing-function: steps(8), steps(8); background-image: url(newton-manzana-sprites.png); }
+.newton-prisma { --w: 144; --h: 84; --f: 6; animation-duration: 0.64s, 3.84s; animation-timing-function: steps(8), steps(6); background-image: url(newton-prisma-sprites.png); }
+.newton-cuna { --w: 128; --h: 80; --f: 4; animation-duration: 0.64s, 2.56s; animation-timing-function: steps(8), steps(4); background-image: url(newton-cuna-sprites.png); }
+.newton-orbita { --w: 128; --h: 128; --f: 19; animation-duration: 0.64s, 12.16s; animation-timing-function: steps(8), steps(19); background-image: url(newton-orbita-sprites.png); }
+.newton-principia { --w: 128; --h: 92; --f: 9; animation-duration: 0.64s, 5.76s; animation-timing-function: steps(8), steps(9); background-image: url(newton-principia-sprites.png); }
+.newton-telescopio { --w: 144; --h: 104; --f: 12; animation-duration: 0.64s, 7.68s; animation-timing-function: steps(8), steps(12); background-image: url(newton-telescopio-sprites.png); }
+.newton-paseo { --w: 96; --h: 72; --f: 4; animation-duration: 0.64s, 2.56s; animation-timing-function: steps(8), steps(4); background-image: url(newton-paseo-sprites.png); }
+.newton-reaccion { --w: 160; --h: 76; --f: 17; animation-duration: 0.64s, 10.88s; animation-timing-function: steps(8), steps(17); background-image: url(newton-reaccion-sprites.png); }
+.newton-mantel { --w: 136; --h: 80; --f: 9; animation-duration: 0.64s, 5.76s; animation-timing-function: steps(8), steps(9); background-image: url(newton-mantel-sprites.png); }
+.newton-vacio { --w: 124; --h: 104; --f: 11; animation-duration: 0.64s, 7.04s; animation-timing-function: steps(8), steps(11); background-image: url(newton-vacio-sprites.png); }
+.newton-disco { --w: 120; --h: 84; --f: 12; animation-duration: 0.64s, 7.68s; animation-timing-function: steps(8), steps(12); background-image: url(newton-disco-sprites.png); }
+.newton-enfriamiento { --w: 128; --h: 92; --f: 12; animation-duration: 0.64s, 7.68s; animation-timing-function: steps(8), steps(12); background-image: url(newton-enfriamiento-sprites.png); }
+.newton-balde { --w: 116; --h: 108; --f: 12; animation-duration: 0.64s, 7.68s; animation-timing-function: steps(8), steps(12); background-image: url(newton-balde-sprites.png); }
+.newton-malabares { --w: 96; --h: 104; --f: 6; animation-duration: 0.64s, 3.84s; animation-timing-function: steps(8), steps(6); background-image: url(newton-malabares-sprites.png); }
+.newton-gato { --w: 136; --h: 84; --f: 16; animation-duration: 0.64s, 10.24s; animation-timing-function: steps(8), steps(16); background-image: url(newton-gato-sprites.png); }
+</style></head><body>
+<header><h1>Newton en pixel art: quince animaciones</h1><button type="button" aria-pressed="false">Pausar</button></header>
+<main>
+<figure><div class="sprite newton-manzana" role="img" aria-label="La manzana cae acelerando, le da en la cabeza y llega la idea."></div><figcaption><h2>La manzana</h2><p>La manzana cae acelerando, le da en la cabeza y llega la idea.</p><small>128 × 112 px, 64 cuadros, 5,12 s</small></figcaption></figure>
+<figure><div class="sprite newton-prisma" role="img" aria-label="Entra luz blanca y salen los siete colores de la portada."></div><figcaption><h2>El prisma</h2><p>Entra luz blanca y salen los siete colores de la portada.</p><small>144 × 84 px, 48 cuadros, 3,84 s</small></figcaption></figure>
+<figure><div class="sprite newton-cuna" role="img" aria-label="Sale una bola, llega una bola: se conservan el momento y la energía."></div><figcaption><h2>La cuna de Newton</h2><p>Sale una bola, llega una bola: se conservan el momento y la energía.</p><small>128 × 80 px, 32 cuadros, 2,56 s</small></figcaption></figure>
+<figure><div class="sprite newton-orbita" role="img" aria-label="Dos tiros caen; el tercero lleva la rapidez justa y da la vuelta al planeta."></div><figcaption><h2>La manzana en órbita</h2><p>Dos tiros caen; el tercero lleva la rapidez justa y da la vuelta al planeta.</p><small>128 × 128 px, 152 cuadros, 12,16 s</small></figcaption></figure>
+<figure><div class="sprite newton-principia" role="img" aria-label="Escribe a la luz de la vela y las ecuaciones salen del papel."></div><figcaption><h2>Los Principia</h2><p>Escribe a la luz de la vela y las ecuaciones salen del papel.</p><small>128 × 92 px, 72 cuadros, 5,76 s</small></figcaption></figure>
+<figure><div class="sprite newton-telescopio" role="img" aria-label="Mira por el lado del tubo y descubre la Luna, Saturno y Júpiter con sus lunas."></div><figcaption><h2>El telescopio reflector</h2><p>Mira por el lado del tubo y descubre la Luna, Saturno y Júpiter con sus lunas.</p><small>144 × 104 px, 96 cuadros, 7,68 s</small></figcaption></figure>
+<figure><div class="sprite newton-paseo" role="img" aria-label="Camina mientras lanza y atrapa una manzana."></div><figcaption><h2>El paseo</h2><p>Camina mientras lanza y atrapa una manzana.</p><small>96 × 72 px, 32 cuadros, 2,56 s</small></figcaption></figure>
+<figure><div class="sprite newton-reaccion" role="img" aria-label="Lanza las balas hacia un lado y el carrito sale hacia el otro, cada vez más rápido."></div><figcaption><h2>Acción y reacción</h2><p>Lanza las balas hacia un lado y el carrito sale hacia el otro, cada vez más rápido.</p><small>160 × 76 px, 136 cuadros, 10,88 s</small></figcaption></figure>
+<figure><div class="sprite newton-mantel" role="img" aria-label="Tira del mantel y la vajilla se queda en su sitio."></div><figcaption><h2>La inercia</h2><p>Tira del mantel y la vajilla se queda en su sitio.</p><small>136 × 80 px, 72 cuadros, 5,76 s</small></figcaption></figure>
+<figure><div class="sprite newton-vacio" role="img" aria-label="Con aire, la pluma se retrasa; en el vacío caen a la vez."></div><figcaption><h2>La pluma y la manzana</h2><p>Con aire, la pluma se retrasa; en el vacío caen a la vez.</p><small>124 × 104 px, 88 cuadros, 7,04 s</small></figcaption></figure>
+<figure><div class="sprite newton-disco" role="img" aria-label="Al girar rápido, los siete colores se ven blancos."></div><figcaption><h2>El disco de colores</h2><p>Al girar rápido, los siete colores se ven blancos.</p><small>120 × 84 px, 96 cuadros, 7,68 s</small></figcaption></figure>
+<figure><div class="sprite newton-enfriamiento" role="img" aria-label="El té se enfría rápido al principio y despacio al final."></div><figcaption><h2>Ley de enfriamiento</h2><p>El té se enfría rápido al principio y despacio al final.</p><small>128 × 92 px, 96 cuadros, 7,68 s</small></figcaption></figure>
+<figure><div class="sprite newton-balde" role="img" aria-label="Cuando el agua gira, su superficie se curva."></div><figcaption><h2>El balde giratorio</h2><p>Cuando el agua gira, su superficie se curva.</p><small>116 × 108 px, 96 cuadros, 7,68 s</small></figcaption></figure>
+<figure><div class="sprite newton-malabares" role="img" aria-label="Tres manzanas en el aire, cada una siguiendo su parábola."></div><figcaption><h2>Malabares</h2><p>Tres manzanas en el aire, cada una siguiendo su parábola.</p><small>96 × 104 px, 48 cuadros, 3,84 s</small></figcaption></figure>
+<figure><div class="sprite newton-gato" role="img" aria-label="La leyenda dice que Newton inventó la puerta para gatos."></div><figcaption><h2>El gato y la gatera</h2><p>La leyenda dice que Newton inventó la puerta para gatos.</p><small>136 × 84 px, 128 cuadros, 10,24 s</small></figcaption></figure>
+</main>
+<script>document.querySelector('button').onclick = function () { var q = document.body.classList.toggle('quieto'); this.textContent = q ? 'Reanudar' : 'Pausar'; this.setAttribute('aria-pressed', q); };</script>
+</body></html>

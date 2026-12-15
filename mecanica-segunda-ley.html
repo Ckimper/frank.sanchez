@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Newton’s second law | Newtonia">Segunda ley de Newton | Newtonia</title>
+   <meta name="description" content="Lección de segunda ley de Newton con simulador de plano inclinado, ejemplo resuelto, problemas y autoevaluación.">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=1.3">
+   <link rel="stylesheet" href="css/responsive.css?v=1.3">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=1.3">
+   <link rel="stylesheet" href="css/newtonia.css?v=1.3">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson">
+      <div class="container">
+         <a href="#pregunta" data-en="Opening question">Pregunta inicial</a>
+         <a href="#teoria" data-en="What the law says">Qué dice la ley</a>
+         <a href="#ecuaciones" data-en="Key equations">Ecuaciones clave</a>
+         <a href="#simulador" data-en="Simulator">Simulador</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#problemas" data-en="Problems">Problemas</a>
+         <a href="#cierre"><span data-for="ing"><span data-en="Design case">Caso de diseño</span></span><span data-for="fis"><span data-en="Derivation">Deducción</span></span></a>
+         <a href="#autoevaluacion" data-en="Self-test">Autoevaluación</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head"><div class="container">
+         <h1 class="frsm-title" data-en="Newton’s &lt;span>second law&lt;/span>">Segunda ley <span>de Newton</span></h1>
+         <p class="frsm-lead" data-en="By the end you will be able to draw a free-body diagram, write the second law in components and decide whether a body with friction moves or not. You need vectors and derivatives.">Al terminar podrás dibujar un diagrama de cuerpo libre, plantear la segunda ley por componentes y decidir si un cuerpo con fricción se mueve o no. Necesitas vectores y derivadas.</p>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+            <section id="pregunta">
+            <h2 data-en="Opening question">Pregunta inicial</h2>
+            <fieldset class="nw-q" data-predict>
+               <legend data-en="Two blocks of the same material slide down the same ramp from rest. One has twice the mass of the other. Which one reaches the bottom first?">Dos bloques del mismo material bajan por la misma rampa desde el reposo. Uno tiene el doble de masa que el otro. ¿Cuál llega primero abajo?</legend>
+               <button type="button" class="nw-opt" data-en="The heavier one">El de mayor masa</button>
+               <button type="button" class="nw-opt" data-en="The lighter one">El de menor masa</button>
+               <button type="button" class="nw-opt" data-en="They arrive at the same time">Llegan al mismo tiempo</button>
+               <div role="status"><p class="nw-why" hidden data-en="Keep your prediction. You will test it in the &lt;a href=&quot;#simulador&quot;>simulator&lt;/a>.">Guarda tu predicción. La comprobarás en el <a href="#simulador">simulador</a>.</p></div>
+            </fieldset>
+            </section>
+
+            <section id="teoria">
+            <h2 data-en="What the law says">Qué dice la ley</h2>
+            <p data-en="The net force on a body is the rate of change of its linear momentum \(\vec p = m\vec v\). If the mass is constant, that equals mass times acceleration:">La fuerza neta sobre un cuerpo es la rapidez con que cambia su momento lineal \(\vec p = m\vec v\). Si la masa es constante, eso equivale a masa por aceleración:</p>
+            <div class="nw-law">\[\sum \vec F = \frac{d\vec p}{dt} = m\,\vec a = m\,\frac{d^2\vec r}{dt^2}\]</div>
+            <p data-en="Three ideas prevent most mistakes:">Tres ideas evitan la mayoría de los errores:</p>
+            <ul>
+               <li data-en="&lt;b>The sum matters, not each force.&lt;/b> The acceleration points along the net force, which may differ from the direction of motion."><b>Importa la suma, no cada fuerza.</b> La aceleración apunta en la dirección de la fuerza neta, que puede no coincidir con la dirección del movimiento.</li>
+               <li data-en="&lt;b>Force changes velocity; it does not sustain it.&lt;/b> With zero net force the body keeps its velocity."><b>La fuerza cambia la velocidad, no la mantiene.</b> Con fuerza neta cero el cuerpo conserva su velocidad.</li>
+               <li data-en="&lt;b>It holds in inertial frames.&lt;/b> Inside a braking car, for instance, objects seem to accelerate although nothing pushes them."><b>Vale en marcos inerciales.</b> Dentro de un auto que frena, por ejemplo, los objetos parecen acelerar sin que nadie los empuje.</li>
+            </ul>
+            <h3 data-en="From the drawing to the equations">Del dibujo a las ecuaciones</h3>
+            <ol>
+               <li data-en="Choose a single body and isolate it from its surroundings.">Elige un solo cuerpo y aíslalo de su entorno.</li>
+               <li data-en="Draw the forces that other bodies exert on it: weight, normal, friction, tension. The product \(m\vec a\) is not a force and is not drawn.">Dibuja las fuerzas que otros cuerpos ejercen sobre él: peso, normal, fricción, tensión. El producto \(m\vec a\) no es una fuerza y no se dibuja.</li>
+               <li data-en="Choose axes. It helps if one follows the acceleration; on a ramp, the \(x\) axis runs along the plane.">Elige ejes. Conviene que uno siga la dirección de la aceleración; en una rampa, el eje \(x\) va a lo largo del plano.</li>
+               <li data-en="Write \(\sum F_x = ma_x\) and \(\sum F_y = ma_y\), and solve.">Escribe \(\sum F_x = ma_x\) y \(\sum F_y = ma_y\), y resuelve.</li>
+            </ol>
+            <h3 data-en="The inclined plane">El plano inclinado</h3>
+            <p data-en="With the \(x\) axis pointing down the slope, the weight splits into \(mg\sin\theta\) along the plane and \(mg\cos\theta\) into it. The block neither leaves the surface nor sinks into it, so \(a_y = 0\):">Con el eje \(x\) cuesta abajo, el peso se descompone en \(mg\,\mathrm{sen}\,\theta\) a lo largo del plano y \(mg\cos\theta\) contra él. El bloque no se separa de la superficie ni la atraviesa, así que \(a_y = 0\):</p>
+            <div class="nw-eq" data-en="\[N - mg\cos\theta = 0 \qquad mg\sin\theta - f = ma_x\]">\[N - mg\cos\theta = 0 \qquad mg\,\mathrm{sen}\,\theta - f = ma_x\]</div>
+            <p data-en="If the block slides, \(f = \mu_k N\) and the mass cancels:">Si el bloque se desliza, \(f = \mu_k N\) y la masa se cancela:</p>
+            <div class="nw-eq" data-en="\[a_x = g\,(\sin\theta - \mu_k\cos\theta)\]">\[a_x = g\,(\mathrm{sen}\,\theta - \mu_k\cos\theta)\]</div>
+            </section>
+
+            <section id="ecuaciones">
+            <h2 data-en="Key equations">Ecuaciones clave</h2>
+            <div class="nw-tablewrap nw-wide"><table class="nw-table">
+               <thead><tr><th scope="col" data-en="Equation">Ecuación</th><th scope="col" data-en="When it applies">Cuándo se aplica</th></tr></thead>
+               <tbody>
+                  <tr><td>\(\sum\vec F = m\vec a\)</td><td data-en="Constant mass, inertial frame and speed much lower than that of light.">Masa constante, marco inercial y rapidez mucho menor que la de la luz.</td></tr>
+                  <tr><td>\(\sum\vec F = d\vec p/dt\)</td><td data-en="General form in an inertial frame, for a system that neither gains nor loses matter.">Forma general en un marco inercial, para un sistema que no gana ni pierde materia.</td></tr>
+                  <tr><td>\(f_s \le \mu_s N\)</td><td data-en="Surfaces that do not slide. It is a limit: static friction takes only the value needed to prevent sliding.">Superficies que no deslizan. Es un límite: la fricción estática toma solo el valor necesario para evitar el deslizamiento.</td></tr>
+                  <tr><td>\(f_k = \mu_k N\)</td><td data-en="Surfaces already sliding. It opposes the sliding.">Superficies que ya deslizan. Se opone al deslizamiento.</td></tr>
+                  <tr><td>\(\tan\theta_c = \mu_s\)</td><td data-en="Angle beyond which a block at rest starts to slide down, if only weight, normal force and friction act.">Ángulo a partir del cual un bloque en reposo empieza a bajar, si solo actúan peso, normal y fricción.</td></tr>
+               </tbody>
+            </table></div>
+            </section>
+
+            <section id="simulador">
+            <h2 data-en="Simulator: block on an inclined plane">Simulador: bloque en un plano inclinado</h2>
+            <p data-en="The block starts from rest and travels up to 2 m. \(F\) is a force you apply up the slope, parallel to the plane. The value \(g = 9.81\ \mathrm{m/s^2}\) is used.">El bloque parte del reposo y recorre hasta 2 m. \(F\) es una fuerza que aplicas cuesta arriba, paralela al plano. Se usa \(g = 9.81\ \mathrm{m/s^2}\).</p>
+            <div class="nw-sim nw-wide no-print">
+               <div class="nw-stage">
+                  <svg id="sim-escena" viewBox="0 0 640 530" role="img" aria-label="Bloque en el plano inclinado con sus fuerzas. Las flechas están a escala entre sí." data-en-aria-label="Block on the inclined plane with its forces. The arrows are to scale with each other."></svg>
+                  <svg id="sim-grafica" viewBox="0 0 640 208" role="img" aria-label="Gráfica de rapidez contra tiempo" data-en-aria-label="Speed against time graph"></svg>
+               </div>
+               <div class="nw-panel">
+                  <label class="nw-slider"><span><span data-en="Angle θ">Ángulo θ</span><output id="o-th" for="s-th"></output></span><input type="range" id="s-th" min="0" max="60" step="1" value="30"></label>
+                  <label class="nw-slider"><span><span data-en="Mass m">Masa m</span><output id="o-m" for="s-m"></output></span><input type="range" id="s-m" min="1" max="10" step="0.5" value="5"></label>
+                  <label class="nw-slider"><span><span data-en="Static friction μ&lt;sub>s&lt;/sub>">Fricción estática μ<sub>s</sub></span><output id="o-us" for="s-us"></output></span><input type="range" id="s-us" min="0" max="1" step="0.01" value="0.4"></label>
+                  <label class="nw-slider"><span><span data-en="Kinetic friction μ&lt;sub>k&lt;/sub>">Fricción cinética μ<sub>k</sub></span><output id="o-uk" for="s-uk"></output></span><input type="range" id="s-uk" min="0" max="1" step="0.01" value="0.3"></label>
+                  <label class="nw-slider"><span><span data-en="Applied force F">Fuerza aplicada F</span><output id="o-f" for="s-f"></output></span><input type="range" id="s-f" min="0" max="35" step="1" value="0"></label>
+                  <div class="nw-actions">
+                     <button type="button" class="pub-btn" id="s-run"></button>
+                     <button type="button" class="pub-btn ghost" id="s-reset" data-en="Reset">Reiniciar</button>
+                  </div>
+                  <label class="nw-check"><input type="checkbox" id="s-comp"> <span data-en="Show the components of the weight">Mostrar las componentes del peso</span></label>
+               </div>
+               <p class="nw-state" id="sim-estado" role="status"></p>
+               <div class="nw-readout">
+                  <div><span data-en="Normal force N">Normal N</span><b id="r-n"></b></div>
+                  <div><span data-en="Friction f">Fricción f</span><b id="r-f"></b></div>
+                  <div><span data-en="Net force">Fuerza neta</span><b id="r-net"></b></div>
+                  <div><span data-en="Acceleration">Aceleración</span><b id="r-a"></b></div>
+                  <div><span data-en="Time">Tiempo</span><b id="r-t"></b></div>
+               </div>
+            </div>
+            <h3 data-en="Try it">Pruébalo</h3>
+            <ol>
+               <li data-en="With \(F = 0\), release the block with 2 kg and then with 4 kg. Compare the times with your prediction.">Con \(F = 0\), suelta el bloque con 2 kg y luego con 4 kg. Compara los tiempos con tu predicción.</li>
+               <li data-en="With \(\mu_s = 0.40\), raise the angle from 0° and note where it starts to move. Compare it with \(\theta_c = \arctan\mu_s\).">Con \(\mu_s = 0.40\), sube el ángulo desde 0° y anota en cuál empieza a moverse. Compáralo con \(\theta_c = \arctan\mu_s\).</li>
+               <li data-en="Set 0° and no friction, with \(F = 20\) N. What happens to the acceleration when you double the mass?">Pon 0° y sin fricción, con \(F = 20\) N. ¿Qué pasa con la aceleración cuando duplicas la masa?</li>
+            </ol>
+            <details class="last"><summary data-en="See what you should have found">Ver qué debiste encontrar</summary>
+               <div><div data-en="&lt;p>1. They arrive at the same time. The weight is twice as large, but so is the mass to be accelerated, and they cancel.&lt;/p>&lt;p>2. It starts to move at 22°, because \(\arctan 0.40 = 21.8°\) and the control moves one degree at a time.&lt;/p>&lt;p>3. The acceleration is halved. Here the net force does not depend on the mass, so \(a = F/m\).&lt;/p>"><p>1. Llegan al mismo tiempo. El peso es el doble, pero la masa que hay que acelerar también, y se cancelan.</p><p>2. Empieza a moverse a 22°, porque \(\arctan 0.40 = 21.8°\) y el control avanza de grado en grado.</p><p>3. La aceleración se reduce a la mitad. Aquí la fuerza neta no depende de la masa, así que \(a = F/m\).</p></div></div></details>
+            </section>
+
+            <section id="ejemplo">
+            <h2 data-en="Worked example">Ejemplo resuelto</h2>
+            <p data-en="A 5.0 kg block is placed at rest on a plane inclined at 30°. The friction coefficients are \(\mu_s = 0.40\) and \(\mu_k = 0.30\). Does it move? If so, how long does it take to travel 2.0 m?">Un bloque de 5.0 kg se coloca en reposo sobre un plano inclinado 30°. Los coeficientes de fricción son \(\mu_s = 0.40\) y \(\mu_k = 0.30\). ¿Se mueve? Si es así, ¿cuánto tarda en recorrer 2.0 m?</p>
+            <h3 data-en="1. Normal force">1. Normal</h3>
+            <div class="nw-eq">\[N = mg\cos\theta = (5.0)(9.81)\cos 30° = 42.5\ \mathrm{N}\]</div>
+            <h3 data-en="2. Does it move?">2. ¿Se mueve?</h3>
+            <p data-en="Compare what pulls the block down the slope with the maximum static friction:">Compara lo que tira del bloque cuesta abajo con la máxima fricción estática:</p>
+            <div class="nw-eq" data-en="\[\begin{aligned} mg\sin\theta &amp;= 24.5\ \mathrm{N}\\ \mu_s N &amp;= 17.0\ \mathrm{N}\end{aligned}\]">\[\begin{aligned} mg\,\mathrm{sen}\,\theta &= 24.5\ \mathrm{N}\\ \mu_s N &= 17.0\ \mathrm{N}\end{aligned}\]</div>
+            <p data-en="Since 24.5 N exceeds 17.0 N, static friction is not enough and the block slides.">Como 24.5 N supera 17.0 N, la fricción estática no alcanza y el bloque desliza.</p>
+            <h3 data-en="3. Acceleration">3. Aceleración</h3>
+            <p data-en="Once it moves, kinetic friction acts, \(f_k = \mu_k N = 12.7\) N:">Ya en movimiento actúa la fricción cinética, \(f_k = \mu_k N = 12.7\) N:</p>
+            <div class="nw-eq">\[a = \frac{24.5 - 12.7}{5.0} = 2.36\ \mathrm{m/s^2}\]</div>
+            <h3 data-en="4. Time">4. Tiempo</h3>
+            <div class="nw-eq">\[t = \sqrt{\frac{2d}{a}} = \sqrt{\frac{2(2.0)}{2.36}} = 1.30\ \mathrm{s}\]</div>
+            <p data-en="Check: without friction the acceleration would be \(g\sin 30° = 4.9\ \mathrm{m/s^2}\). The result is smaller, as it should be.">Comprobación: sin fricción la aceleración sería \(g\,\mathrm{sen}\,30° = 4.9\ \mathrm{m/s^2}\). El resultado es menor, como debe ser.</p>
+            <button type="button" class="pub-btn ghost no-print" data-sim="30,5,0.4,0.3,0" data-en="Load this case in the simulator">Cargar este caso en el simulador</button>
+            </section>
+
+            <section id="problemas">
+            <h2 data-en="Problems">Problemas</h2>
+            <p data-en="Try each one before opening the solution.">Intenta cada uno antes de abrir la solución.</p>
+            <p data-en="&lt;b>1.&lt;/b> A 1200 kg car goes from 0 to 25 m/s in 10 s on a straight, level road. What is the average net force on it?"><b>1.</b> Un auto de 1200 kg pasa de 0 a 25 m/s en 10 s por una carretera recta y horizontal. ¿Cuál es la fuerza neta media sobre él?</p>
+            <details class="last"><summary data-en="Solution to problem 1">Solución del problema 1</summary>
+               <div><div data-en="The average acceleration is \(25/10 = 2.5\ \mathrm{m/s^2}\), so \(F = (1200)(2.5) = 3.0\times10^3\) N, in the direction of motion.">La aceleración media es \(25/10 = 2.5\ \mathrm{m/s^2}\), así que \(F = (1200)(2.5) = 3.0\times10^3\) N, en la dirección del movimiento.</div></div></details>
+            <p data-en="&lt;b>2.&lt;/b> Masses of 3.0 kg and 5.0 kg hang from a light string over a massless, frictionless pulley. Find the acceleration and the tension."><b>2.</b> Dos masas de 3.0 kg y 5.0 kg cuelgan de una cuerda ligera que pasa por una polea sin masa ni fricción. Halla la aceleración y la tensión.</p>
+            <details class="last"><summary data-en="Solution to problem 2">Solución del problema 2</summary>
+               <div><div data-en="&lt;p>Apply the second law to each mass: \(T - m_1g = m_1a\) and \(m_2g - T = m_2a\). Adding them cancels the tension:&lt;/p>\[a = \frac{m_2-m_1}{m_1+m_2}\,g = \frac{2.0}{8.0}(9.81) = 2.45\ \mathrm{m/s^2}\]&lt;p>Then \(T = m_1(g+a) = 36.8\) N. It lies between the two weights, 29.4 N and 49.1 N.&lt;/p>"><p>Aplica la segunda ley a cada masa: \(T - m_1g = m_1a\) y \(m_2g - T = m_2a\). Al sumarlas, la tensión se cancela:</p>\[a = \frac{m_2-m_1}{m_1+m_2}\,g = \frac{2.0}{8.0}(9.81) = 2.45\ \mathrm{m/s^2}\]<p>Luego \(T = m_1(g+a) = 36.8\) N. Queda entre los dos pesos, 29.4 N y 49.1 N.</p></div></div></details>
+            <p data-en="&lt;b>3.&lt;/b> A boat of mass \(m\) switches off its engine while moving at \(v_0\). The water slows it with a force \(-bv\). Find \(v(t)\) and the distance it travels before stopping."><b>3.</b> Una lancha de masa \(m\) apaga el motor cuando va a \(v_0\). El agua la frena con una fuerza \(-bv\). Halla \(v(t)\) y la distancia que recorre hasta detenerse.</p>
+            <details class="last"><summary data-en="Solution to problem 3">Solución del problema 3</summary>
+               <div><div data-en="&lt;p>The second law is a separable differential equation:&lt;/p>\[m\frac{dv}{dt} = -bv \;\Rightarrow\; v(t) = v_0\,e^{-bt/m}\]&lt;p>The distance is the integral of the velocity:&lt;/p>\[d = \int_0^\infty v_0\,e^{-bt/m}\,dt = \frac{mv_0}{b}\]&lt;p>In this model the boat takes an infinite time to stop, but the distance is finite.&lt;/p>"><p>La segunda ley es una ecuación diferencial separable:</p>\[m\frac{dv}{dt} = -bv \;\Rightarrow\; v(t) = v_0\,e^{-bt/m}\]<p>La distancia es la integral de la velocidad:</p>\[d = \int_0^\infty v_0\,e^{-bt/m}\,dt = \frac{mv_0}{b}\]<p>En este modelo la lancha tarda un tiempo infinito en detenerse, pero la distancia es finita.</p></div></div></details>
+            </section>
+
+            <section id="cierre">
+            <div class="nw-ver no-print" role="group" aria-label="Versión del curso" data-en-aria-label="Course version">
+            <button type="button" data-set-ver="ing" data-en="Engineering">Ingeniería</button>
+            <button type="button" data-set-ver="fis" data-en="Physics">Física</button>
+         </div>
+            <div data-for="ing">
+            <h2 data-en="Design case: an unloading chute">Caso de diseño: una rampa de descarga</h2>
+            <p data-en="A warehouse needs a straight 3.0 m chute to bring boxes down. They must start sliding on their own and leave at no more than 2.0 m/s. Depending on the box, \(\mu_s\) ranges from 0.40 to 0.50 and \(\mu_k\) from 0.30 to 0.35. What angle and what shape do you choose?">Un almacén necesita una rampa recta de 3.0 m para bajar cajas. Deben empezar a deslizar solas y salir a no más de 2.0 m/s. Según la caja, \(\mu_s\) va de 0.40 a 0.50 y \(\mu_k\) de 0.30 a 0.35. ¿Qué ángulo y qué forma le das?</p>
+            <h3 data-en="1. Make every box start">1. Que todas arranquen</h3>
+            <p data-en="A box starts if \(\tan\theta > \mu_s\). The critical case is the roughest one:">La caja arranca si \(\tan\theta > \mu_s\). El caso crítico es la más áspera:</p>
+            <div class="nw-eq">\[\theta > \arctan 0.50 = 26.6° \;\Rightarrow\; \theta = 27°\]</div>
+            <h3 data-en="2. Speed at the end of the chute">2. Velocidad al final de la rampa</h3>
+            <p data-en="For the speed the critical case is the opposite one, the most slippery box, with \(\mu_k = 0.30\):">Para la velocidad el caso crítico es el contrario, la caja más resbaladiza, con \(\mu_k = 0.30\):</p>
+            <div class="nw-eq" data-en="\[v = \sqrt{2gL(\sin\theta - \mu_k\cos\theta)} = 3.3\ \mathrm{m/s}\]">\[v = \sqrt{2gL(\mathrm{sen}\,\theta - \mu_k\cos\theta)} = 3.3\ \mathrm{m/s}\]</div>
+            <p data-en="That is too fast. A smaller angle does not help, because the rough boxes would no longer start. They must be slowed down afterwards.">Es demasiado. Bajar el ángulo no sirve, porque las cajas ásperas dejarían de arrancar. Hay que frenarlas después.</p>
+            <h3 data-en="3. A level stretch to slow down">3. Un tramo horizontal para frenar</h3>
+            <p data-en="On a level stretch of the same material the box slows down at \(a = \mu_k g\). To reach 2.0 m/s it needs:">En un tramo plano del mismo material la caja frena con \(a = \mu_k g\). Para llegar a 2.0 m/s necesita:</p>
+            <div class="nw-eq">\[d = \frac{v^2 - (2.0)^2}{2\mu_k g} = \frac{10.99 - 4.00}{2(0.30)(9.81)} = 1.19\ \mathrm{m} \;\Rightarrow\; d = 1.2\ \mathrm{m}\]</div>
+            <h3 data-en="4. Check the other extreme">4. Comprobar el otro extremo</h3>
+            <p data-en="With \(\mu_k = 0.35\) the box reaches the level stretch at 2.9 m/s and leaves at 0.35 m/s: it does not get stuck, but it comes very close. With a 1.3 m stretch it would stop before leaving.">Con \(\mu_k = 0.35\) la caja llega al tramo plano a 2.9 m/s y sale a 0.35 m/s: no se atasca, pero queda muy cerca de hacerlo. Con un tramo de 1.3 m se detendría antes de salir.</p>
+            <p data-en="&lt;b>Design:&lt;/b> a chute at 27° and a level stretch of 1.2 m. The margin is small, so measure the friction of the real boxes before building. The calculation assumes that no speed is lost at the joint between the two stretches."><b>Diseño:</b> rampa a 27° y tramo plano de 1.2 m. El margen es pequeño, así que conviene medir la fricción de las cajas reales antes de construir. El cálculo supone que no se pierde velocidad en la unión entre los dos tramos.</p>
+            <button type="button" class="pub-btn ghost no-print" data-sim="27,5,0.5,0.35,0" data-en="Load the roughest box in the simulator">Cargar la caja más áspera en el simulador</button>
+            </div>
+            <div data-for="fis">
+            <h2 data-en="Derivation: the second law in polar coordinates">Deducción: la segunda ley en coordenadas polares</h2>
+            <p data-en="In Cartesian coordinates each component obeys \(F_i = m\ddot x_i\). In polar coordinates writing \(F_r = m\ddot r\) is not enough, because the unit vectors change direction as the particle moves.">En coordenadas cartesianas cada componente cumple \(F_i = m\ddot x_i\). En polares no basta con escribir \(F_r = m\ddot r\), porque los vectores unitarios cambian de dirección al moverse la partícula.</p>
+            <h3 data-en="1. Derivatives of the unit vectors">1. Derivadas de los vectores unitarios</h3>
+            <div class="nw-eq" data-en="\[\hat r = \cos\phi\,\hat x + \sin\phi\,\hat y \qquad \hat\phi = -\sin\phi\,\hat x + \cos\phi\,\hat y\]">\[\hat r = \cos\phi\,\hat x + \mathrm{sen}\,\phi\,\hat y \qquad \hat\phi = -\mathrm{sen}\,\phi\,\hat x + \cos\phi\,\hat y\]</div>
+            <p data-en="Since \(\hat x\) and \(\hat y\) are fixed, differentiating with respect to time gives:">Como \(\hat x\) y \(\hat y\) son fijos, al derivar respecto al tiempo queda:</p>
+            <div class="nw-eq">\[\frac{d\hat r}{dt} = \dot\phi\,\hat\phi \qquad \frac{d\hat\phi}{dt} = -\dot\phi\,\hat r\]</div>
+            <h3 data-en="2. Velocity and acceleration">2. Velocidad y aceleración</h3>
+            <p data-en="Differentiate \(\vec r = r\hat r\) twice with the product rule:">Deriva \(\vec r = r\hat r\) dos veces con la regla del producto:</p>
+            <div class="nw-eq">\[\begin{aligned}\dot{\vec r} &amp;= \dot r\,\hat r + r\dot\phi\,\hat\phi\\ \ddot{\vec r} &amp;= (\ddot r - r\dot\phi^2)\,\hat r + (r\ddot\phi + 2\dot r\dot\phi)\,\hat\phi\end{aligned}\]</div>
+            <h3 data-en="3. The second law">3. La segunda ley</h3>
+            <div class="nw-law">\[\begin{aligned}F_r &amp;= m(\ddot r - r\dot\phi^2)\\ F_\phi &amp;= m(r\ddot\phi + 2\dot r\dot\phi)\end{aligned}\]</div>
+            <h3 data-en="4. Limiting cases">4. Casos límite</h3>
+            <ul>
+               <li data-en="&lt;b>Constant radius.&lt;/b> With \(\dot r = \ddot r = 0\) we get \(F_r = -mr\dot\phi^2\), the centripetal force."><b>Radio constante.</b> Con \(\dot r = \ddot r = 0\) queda \(F_r = -mr\dot\phi^2\), la fuerza centrípeta.</li>
+               <li data-en="&lt;b>Constant angle.&lt;/b> With \(\dot\phi = \ddot\phi = 0\) we recover \(F_r = m\ddot r\), motion along a line through the origin."><b>Ángulo constante.</b> Con \(\dot\phi = \ddot\phi = 0\) se recupera \(F_r = m\ddot r\), el movimiento en una recta que pasa por el origen.</li>
+               <li data-en="&lt;b>Pendulum of length \(L\).&lt;/b> The angular component gives \(-mg\sin\phi = mL\ddot\phi\). For small angles, \(\ddot\phi = -(g/L)\phi\): an oscillator with \(\omega = \sqrt{g/L}\)."><b>Péndulo de longitud \(L\).</b> La componente angular da \(-mg\,\mathrm{sen}\,\phi = mL\ddot\phi\). Para ángulos pequeños, \(\ddot\phi = -(g/L)\phi\): un oscilador con \(\omega = \sqrt{g/L}\).</li>
+            </ul>
+            <p data-en="&lt;b>Think about it:&lt;/b> a free particle that does not pass through the origin has \(\ddot r \neq 0\) although no force acts on it. Why does this not contradict the second law?"><b>Para pensar:</b> una partícula libre que no pasa por el origen tiene \(\ddot r \neq 0\) aunque ninguna fuerza actúe sobre ella. ¿Por qué no contradice la segunda ley?</p>
+            <details class="last"><summary data-en="Answer">Respuesta</summary>
+               <div><div data-en="With \(F_r = 0\) the equation requires \(\ddot r = r\dot\phi^2\), not \(\ddot r = 0\). The distance to the origin changes non-uniformly, but the acceleration \(\ddot{\vec r}\) is zero and the path is straight.">Con \(F_r = 0\) la ecuación exige \(\ddot r = r\dot\phi^2\), no \(\ddot r = 0\). La distancia al origen cambia de forma no uniforme, pero la aceleración \(\ddot{\vec r}\) es cero y la trayectoria es recta.</div></div></details>
+            </div>
+            </section>
+
+            <section id="autoevaluacion">
+            <h2 data-en="Self-test">Autoevaluación</h2>
+            <fieldset class="nw-q">
+               <legend data-en="1. The net force on a moving body becomes zero. What happens?">1. La fuerza neta sobre un cuerpo en movimiento se vuelve cero. ¿Qué ocurre?</legend>
+               <button type="button" class="nw-opt" data-en="It stops at once">Se detiene de inmediato</button>
+               <button type="button" class="nw-opt" data-en="It slows down gradually">Frena poco a poco</button>
+               <button type="button" class="nw-opt" data-ok data-en="It continues at constant velocity">Sigue con velocidad constante</button>
+               <div role="status"><p class="nw-why" hidden data-en="With no net force there is no acceleration, so the velocity does not change. Slowing down would require a force.">Sin fuerza neta no hay aceleración, así que la velocidad no cambia. Para frenar haría falta una fuerza.</p></div>
+            </fieldset>
+            <fieldset class="nw-q">
+               <legend data-en="2. You apply the same net force to a body with twice the mass. Its acceleration is:">2. Aplicas la misma fuerza neta a un cuerpo con el doble de masa. Su aceleración es:</legend>
+               <button type="button" class="nw-opt" data-en="the same">la misma</button>
+               <button type="button" class="nw-opt" data-ok data-en="half">la mitad</button>
+               <button type="button" class="nw-opt" data-en="twice as large">el doble</button>
+               <div role="status"><p class="nw-why" hidden data-en="\(a = F/m\): with a fixed force, doubling the mass halves the acceleration.">\(a = F/m\): con la fuerza fija, duplicar la masa reduce la aceleración a la mitad.</p></div>
+            </fieldset>
+            <fieldset class="nw-q">
+               <legend data-en="3. On a plane inclined at an angle θ, with no other forces perpendicular to the plane, the normal force is:">3. En un plano inclinado un ángulo θ, sin otras fuerzas perpendiculares al plano, la normal vale:</legend>
+               <button type="button" class="nw-opt" data-en="\(mg\)">\(mg\)</button>
+               <button type="button" class="nw-opt" data-en="\(mg\sin\theta\)">\(mg\,\mathrm{sen}\,\theta\)</button>
+               <button type="button" class="nw-opt" data-ok data-en="\(mg\cos\theta\)">\(mg\cos\theta\)</button>
+               <div role="status"><p class="nw-why" hidden data-en="The normal force balances only the component of the weight perpendicular to the plane. It equals \(mg\) only if \(\theta = 0\).">La normal solo equilibra la componente del peso perpendicular al plano. Vale \(mg\) únicamente si \(\theta = 0\).</p></div>
+            </fieldset>
+            <fieldset class="nw-q">
+               <legend data-en="4. A 2.0 kg box rests on a level floor, with \(\mu_s = 0.50\) and \(\mu_k = 0.30\). You push it horizontally with 8.0 N. How large is the friction?">4. Una caja de 2.0 kg está en reposo en un piso horizontal, con \(\mu_s = 0.50\) y \(\mu_k = 0.30\). La empujas horizontalmente con 8.0 N. ¿Cuánto vale la fricción?</legend>
+               <button type="button" class="nw-opt" data-en="5.9 N">5.9 N</button>
+               <button type="button" class="nw-opt" data-ok data-en="8.0 N">8.0 N</button>
+               <button type="button" class="nw-opt" data-en="9.8 N">9.8 N</button>
+               <div role="status"><p class="nw-why" hidden data-en="The static limit is \(\mu_s N = 9.8\) N, larger than your push. The box does not move and friction only matches the 8.0 N.">El límite estático es \(\mu_s N = 9.8\) N, mayor que tu empuje. La caja no se mueve y la fricción solo iguala los 8.0 N.</p></div>
+            </fieldset>
+            <fieldset class="nw-q">
+               <legend data-en="5. A 60 kg person stands on a scale in a lift accelerating upwards at 2.0 m/s². What force does the scale exert?">5. Una persona de 60 kg está sobre una balanza en un ascensor que acelera hacia arriba a 2.0 m/s². ¿Qué fuerza ejerce la balanza?</legend>
+               <button type="button" class="nw-opt" data-en="469 N">469 N</button>
+               <button type="button" class="nw-opt" data-en="589 N">589 N</button>
+               <button type="button" class="nw-opt" data-ok data-en="709 N">709 N</button>
+               <div role="status"><p class="nw-why" hidden data-en="\(N - mg = ma\), hence \(N = 60(9.81 + 2.0) = 709\) N. The 589 N is the weight, and 469 N corresponds to accelerating downwards.">\(N - mg = ma\), de donde \(N = 60(9.81 + 2.0) = 709\) N. Los 589 N son el peso, y 469 N corresponde a acelerar hacia abajo.</p></div>
+            </fieldset>
+            <div class="no-print">
+               <p role="status"><b id="puntaje"></b></p>
+               <div class="nw-actions">
+                  <button type="button" class="pub-btn" data-mark="segunda-ley"></button>
+                  <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+                  <button type="button" class="pub-btn ghost" id="reintentar" hidden data-en="Answer again">Responder de nuevo</button>
+               </div>
+               <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            </div>
+            <p class="no-print" data-en="&lt;b>In the lab:&lt;/b> this lesson matches experiments 6, Newton’s second law, and 8, friction forces, of &lt;a href=&quot;laboratorios.html#lab1&quot;>FISI 3173&lt;/a>."><b>En el laboratorio:</b> esta lección corresponde a los experimentos 6, la segunda ley de Newton, y 8, las fuerzas de fricción, de <a href="laboratorios.html#lab1">FISI 3173</a>.</p>
+            <p class="no-print" data-for="ing"><span data-en="&lt;b>Next lesson:&lt;/b> connected bodies, cables and pulleys, in preparation. See the &lt;a href=&quot;mecanica.html&quot;>module order&lt;/a>."><b>Siguiente lección:</b> cuerpos conectados, cables y poleas, en preparación. Consulta el <a href="mecanica.html">orden del módulo</a>.</span></p>
+            <p class="no-print" data-for="fis"><span data-en="&lt;b>Next lesson:&lt;/b> drag and charges in magnetic fields, in preparation. See the &lt;a href=&quot;mecanica.html&quot;>module order&lt;/a>."><b>Siguiente lección:</b> arrastre y cargas en campos magnéticos, en preparación. Consulta el <a href="mecanica.html">orden del módulo</a>.</span></p>
+            </section>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=1.3"></script>
+   <script src="js/frsm.js?v=1.3"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=1.3"></script>
+   <script src="js/sim-plano.js?v=1.3"></script>
+</body>
+</html>

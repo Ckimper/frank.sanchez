@@ -1,86 +1,86 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
    <meta charset="utf-8">
    <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>Page not found | Frank Sánchez</title>
+   <title data-en="Page not found | Newtonia">Página no encontrada | Newtonia</title>
    <meta name="robots" content="noindex">
-   <meta name="description" content="This page does not exist on Frank R. Sánchez-Monteza's website. Go back to the home page, research, publications or the virtual lab.">
-   <meta name="author" content="Frank R. Sánchez-Monteza">
-   <!-- absolute URLs: this page can be served at any address on GitHub Pages -->
-   <link rel="icon" href="https://ckimper.github.io/frank.sanchez/images/fev.jpg" type="image/jpeg">
-   <meta property="og:type" content="website">
-   <meta property="og:site_name" content="Frank R. Sánchez-Monteza">
-   <meta property="og:title" content="Page not found | Frank Sánchez">
-   <meta property="og:description" content="This page does not exist. Visit the home page of Frank R. Sánchez-Monteza.">
-   <meta property="og:url" content="https://ckimper.github.io/frank.sanchez/">
-   <meta property="og:image" content="https://ckimper.github.io/frank.sanchez/images/og-image.jpg">
-   <meta name="twitter:card" content="summary_large_image">
-   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
-   <style>
-      :root { --y: #f5c729; --d: #252f2d; }
-      * { box-sizing: border-box; }
-      body {
-         margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-         background: var(--d); color: #d8dcdb; font-family: 'Poppins', Arial, sans-serif; text-align: center; padding: 24px;
-      }
-      .logo { font-size: 44px; font-weight: 700; letter-spacing: 1px; color: #fff; text-decoration: none; }
-      .logo span { color: var(--y); }
-      .code { font-size: clamp(90px, 22vw, 170px); font-weight: 700; line-height: 1; color: var(--y); margin: 26px 0 6px; }
-      .code small { display: block; font-size: 16px; font-weight: 500; color: #aab1af; letter-spacing: .2em; margin-top: 10px; }
-      h1 { color: #fff; font-size: 26px; margin: 22px 0 8px; }
-      p { max-width: 520px; margin: 0 auto 28px; line-height: 1.7; }
-      .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-      .links a {
-         padding: 11px 20px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 15px;
-         border: 2px solid var(--y); color: var(--y);
-      }
-      .links a.main { background: var(--y); color: var(--d); }
-      .links a:hover { background: #fff; border-color: #fff; color: var(--d); }
-      a:focus-visible { outline: 3px solid var(--y); outline-offset: 3px; }
-   </style>
+   <meta name="description" content="Esta página no existe en Newtonia. Vuelve al inicio, a los cursos o a los laboratorios.">
+   <!-- The server shows this page at whatever address failed (e.g. /a/b/c), so relative links
+        are resolved from the site's root. On GitHub Pages the root is /repository/. -->
+   <script>(function(){if(location.protocol==='file:')return;var b='/',p=location.pathname.split('/')[1];if(/\.github\.io$/.test(location.hostname)&&p&&p.indexOf('.')<0)b='/'+p+'/';var e=document.createElement('base');e.href=b;document.head.appendChild(e)})();</script>
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=1.3">
+   <link rel="stylesheet" href="css/responsive.css?v=1.3">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=1.3">
+   <link rel="stylesheet" href="css/newtonia.css?v=1.3">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
 </head>
 <body>
-   <main>
-      <a class="logo" data-home href="index.html">FR<span>SM</span></a>
-      <div class="code">404<small>NANO-SIZED ERROR</small></div>
-      <h1>This page could not be found</h1>
-      <p>Like a nanoparticle, it may be too small to see&hellip; or it simply does not exist.
-         Check the address or go back to the home page.</p>
-      <nav class="links">
-         <a class="main" data-home href="index.html">Home</a>
-         <a data-page="portfolio.html" href="portfolio.html">Research</a>
-         <a data-page="publications.html" href="publications.html">Publications</a>
-         <a data-page="blog.html" href="blog.html">Blog</a>
-         <a data-page="contact.html" href="contact.html">Contact</a>
-      </nav>
-   </main>
-   <script>
-      // On GitHub Pages this page can be shown at any address (e.g. /frank.sanchez/a/b/c),
-      // so links are rebuilt from the site's base folder.
-      (function () {
-         var base = '/';
-         if (/\.github\.io$/.test(location.hostname)) {
-            var first = location.pathname.split('/')[1];
-            if (first && first.indexOf('.') === -1) base = '/' + first + '/';
-         }
-         document.querySelectorAll('[data-home]').forEach(function (a) { a.href = base; });
-         document.querySelectorAll('[data-page]').forEach(function (a) { a.href = base + a.getAttribute('data-page'); });
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
 
-         // Spanish version (same language choice as the rest of the site)
-         var l; try { l = localStorage.getItem('frsm-lang'); } catch (e) {}
-         if (l !== 'es' && l !== 'en') l = /^es\b/i.test(navigator.language || '') ? 'es' : 'en';
-         if (l === 'es') {
-            document.documentElement.lang = 'es';
-            document.title = 'Página no encontrada | Frank Sánchez';
-            document.querySelector('.code small').textContent = 'ERROR NANOMÉTRICO';
-            document.querySelector('h1').textContent = 'No se encontró esta página';
-            document.querySelector('main p').innerHTML = 'Como una nanopartícula, puede que sea demasiado pequeña para verla&hellip; o simplemente no existe. Revisa la dirección o vuelve a la página de inicio.';
-            var names = { 'portfolio.html': 'Investigación', 'publications.html': 'Publicaciones', 'contact.html': 'Contacto' };
-            document.querySelector('.links a.main').textContent = 'Inicio';
-            document.querySelectorAll('[data-page]').forEach(function (a) { var n = names[a.getAttribute('data-page')]; if (n) a.textContent = n; });
-         }
-      })();
-   </script>
+   <main class="nw-main">
+      <section class="nw-hero nw-404">
+         <div class="container">
+            <div class="nw-hero-text">
+               <p class="nw-404-code">404</p>
+               <h1 data-en="This page does not exist">Esta página no existe</h1>
+               <p class="hero-focus" data-en="The address may be misspelled or the page may have moved.">Puede que la dirección esté mal escrita o que la página haya cambiado de lugar.</p>
+               <a class="hero-btn" href="index.html" data-en="Go to the home page">Ir al inicio</a>
+               <p class="nw-404-links"><a href="cursos.html" data-en="Find a lesson in Courses">Buscar una lección en Cursos</a> <a href="laboratorios.html" data-en="See the labs">Ver los laboratorios</a></p>
+            </div>
+            <div class="nw-show nw-404-cat" aria-hidden="true"><div class="nw-px" style="--w:136;--h:84;--f:16;background-image:url(animaciones-newton/newton-gato-sprites.png)"></div></div>
+         </div>
+      </section>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=1.3"></script>
+   <script src="js/frsm.js?v=1.3"></script>
+   <script src="js/newtonia.js?v=1.3"></script>
+   <script>/* <base> would send the skip link to the home page */document.querySelectorAll('a[href^="#"]').forEach(function(a){a.href=location.pathname+location.search+a.getAttribute("href")});</script>
 </body>
 </html>

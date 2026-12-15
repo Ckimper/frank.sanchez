@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Courses | Newtonia">Cursos | Newtonia</title>
+   <meta name="description" content="Los módulos de Newtonia en dos versiones, Ingeniería y Física, con sus lecciones en el orden sugerido de estudio.">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=1.3">
+   <link rel="stylesheet" href="css/responsive.css?v=1.3">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=1.3">
+   <link rel="stylesheet" href="css/newtonia.css?v=1.3">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <main class="nw-main">
+<header class="nw-head"><div class="container">
+         <h1 class="frsm-title" data-en="Our &lt;span>courses&lt;/span>">Nuestros <span>cursos</span></h1>
+         <p class="frsm-lead" data-en="Choose your version. The modules are in the order in which it helps to study them. Linked lessons are available; the rest are in preparation.">Elige tu versión. Los módulos van en el orden en que conviene estudiarlos. Las lecciones con enlace ya están disponibles; las demás están en preparación.</p>
+      </div></header>
+      <section class="nw-section"><div class="container">
+         <div class="nw-ver no-print" role="group" aria-label="Versión del curso" data-en-aria-label="Course version">
+            <button type="button" data-set-ver="ing" data-en="Engineering">Ingeniería</button>
+            <button type="button" data-set-ver="fis" data-en="Physics">Física</button>
+            <a href="laboratorios.html" data-en="Labs">Laboratorios</a>
+         </div>
+         <p class="nw-verline" data-for="ing"><span data-en="53 lessons that follow the order of &lt;a class=&quot;nw-link&quot; href=&quot;https://openstax.org/details/books/college-physics-2e&quot;>College Physics 2e&lt;/a> (OpenStax), with calculus and Gauss’s law added. Next to each lesson is its chapter or section; CP is that book.">53 lecciones que siguen el orden de <a class="nw-link" href="https://openstax.org/details/books/college-physics-2e">College Physics 2e</a> (OpenStax), con cálculo y ley de Gauss añadidos. Junto a cada lección está el capítulo o la sección; CP es ese libro.</span></p>
+         <p class="nw-verline" data-for="fis"><span data-en="126 lessons, from general physics to quantum mechanics, solid state and particles. Next to each lesson are the book and its chapters; UP3 is &lt;a class=&quot;nw-link&quot; href=&quot;https://openstax.org/details/books/university-physics-volume-3&quot;>University Physics 3&lt;/a> (OpenStax).">126 lecciones, de la física general a la mecánica cuántica, el estado sólido y las partículas. Junto a cada lección están el libro y sus capítulos; UP3 es <a class="nw-link" href="https://openstax.org/details/books/university-physics-volume-3">University Physics 3</a> (OpenStax).</span></p>
+         <div class="nw-search">
+            <label for="buscar" data-en="Find a lesson">Buscar una lección</label>
+            <input id="buscar" type="search" placeholder="Por ejemplo: energía" data-en-placeholder="For example: energy" autocomplete="off">
+         </div>
+         <div role="status"><p id="sin-resultados" hidden data-en="No lesson in this version matches. Try another word or switch version.">Ninguna lección de esta versión coincide. Prueba con otra palabra o cambia de versión.</p></div>
+         <div class="nw-areas" data-for="ing">
+            <section class="nw-area lab-panel" id="i1">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-arrows" aria-hidden="true"></i></span><div><h2 data-en="1. Measurement and tools">1. Medición y herramientas</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Units, conversions and dimensional analysis">Unidades, conversiones y análisis dimensional</span> <small>CP 1.2</small></li>
+                  <li><span data-en="Precision, uncertainty and estimation">Precisión, incertidumbre y estimación</span> <small>CP 1.3, 1.4</small></li>
+                  <li><span data-en="Vectors and components">Vectores y componentes</span> <small>CP 3.2, 3.3</small></li>
+                  <li><span data-en="Derivatives and integrals for physics">Derivadas e integrales para física</span></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i2">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-rocket" aria-hidden="true"></i></span><div><h2 data-en="2. Motion and forces">2. Movimiento y fuerzas</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="One-dimensional kinematics">Cinemática en una dimensión</span> <small>CP 2</small></li>
+                  <li><span data-en="Projectiles and relative velocity">Proyectiles y velocidad relativa</span> <small>CP 3.4, 3.5</small></li>
+                  <li><span data-en="Newton’s laws and free-body diagrams">Leyes de Newton y diagramas de cuerpo libre</span> <small>CP 4.1–4.6</small></li>
+                  <li><a class="nw-link" href="mecanica-segunda-ley.html" data-en="Newton’s second law on an inclined plane">Segunda ley de Newton en el plano inclinado</a> <span data-done-for="segunda-ley" hidden><span data-en="(studied ✓)">(estudiada ✓)</span></span> <small>CP 4.3, 4.5, 5.1</small></li>
+                  <li><span data-en="Connected bodies, cables and pulleys">Cuerpos conectados, cables y poleas</span> <small>CP 4.7</small></li>
+                  <li><span data-en="Drag and terminal velocity">Arrastre y velocidad terminal</span> <small>CP 5.2</small></li>
+                  <li><span data-en="Circular motion, curves and banking">Movimiento circular, curvas y peraltes</span> <small>CP 6.1–6.3</small></li>
+                  <li><span data-en="Gravitation and satellites">Gravitación y satélites</span> <small>CP 6.5, 6.6</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i3">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-dashboard" aria-hidden="true"></i></span><div><h2 data-en="3. Energy and linear momentum">3. Energía y momento lineal</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Work and kinetic energy">Trabajo y energía cinética</span> <small>CP 7.1, 7.2</small></li>
+                  <li><span data-en="Potential energy and conservation">Energía potencial y conservación</span> <small>CP 7.3–7.6</small></li>
+                  <li><span data-en="Power and efficiency">Potencia y eficiencia</span> <small>CP 7.7, 7.9</small></li>
+                  <li><span data-en="Impulse and collisions">Impulso y choques</span> <small>CP 8.1–8.6</small></li>
+                  <li><span data-en="Rocket propulsion">Propulsión de cohetes</span> <small>CP 8.7</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i4">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-cogs" aria-hidden="true"></i></span><div><h2 data-en="4. Statics, rotation and materials">4. Estática, rotación y materiales</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Equilibrium and torque">Equilibrio y torque</span> <small>CP 9.1–9.4</small></li>
+                  <li><span data-en="Simple machines">Máquinas simples</span> <small>CP 9.5</small></li>
+                  <li><span data-en="Stress, strain and elastic moduli">Esfuerzo, deformación y módulos elásticos</span> <small>CP 5.3</small></li>
+                  <li><span data-en="Rotational dynamics and moment of inertia">Dinámica de rotación y momento de inercia</span> <small>CP 10.1–10.4</small></li>
+                  <li><span data-en="Angular momentum and gyroscopes">Momento angular y giróscopos</span> <small>CP 10.5–10.7</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i5">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-tint" aria-hidden="true"></i></span><div><h2 data-en="5. Fluids">5. Fluidos</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Pressure and manometers">Presión y manómetros</span> <small>CP 11.1–11.6</small></li>
+                  <li><span data-en="Buoyancy and surface tension">Flotación y tensión superficial</span> <small>CP 11.7, 11.8</small></li>
+                  <li><span data-en="Flow rate and Bernoulli’s equation">Caudal y ecuación de Bernoulli</span> <small>CP 12.1–12.3</small></li>
+                  <li><span data-en="Viscosity, Poiseuille and turbulence">Viscosidad, Poiseuille y turbulencia</span> <small>CP 12.4–12.6</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i6">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-fire" aria-hidden="true"></i></span><div><h2 data-en="6. Heat and thermodynamics">6. Calor y termodinámica</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Temperature and thermal expansion">Temperatura y dilatación térmica</span> <small>CP 13.1, 13.2</small></li>
+                  <li><span data-en="Ideal gas, phase changes and humidity">Gas ideal, cambios de fase y humedad</span> <small>CP 13.3–13.6</small></li>
+                  <li><span data-en="Calorimetry and latent heat">Calorimetría y calor latente</span> <small>CP 14.1–14.3</small></li>
+                  <li><span data-en="Conduction, convection and radiation">Conducción, convección y radiación</span> <small>CP 14.4–14.7</small></li>
+                  <li><span data-en="First law and processes">Primera ley y procesos</span> <small>CP 15.1, 15.2</small></li>
+                  <li><span data-en="Engines, refrigerators and the Carnot cycle">Motores, refrigeradores y ciclo de Carnot</span> <small>CP 15.3–15.5</small></li>
+                  <li><span data-en="Entropy">Entropía</span> <small>CP 15.6, 15.7</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i7">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-signal" aria-hidden="true"></i></span><div><h2 data-en="7. Vibrations, waves and sound">7. Vibraciones, ondas y sonido</h2><a class="nw-code" href="#codigos">FISI 3171</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Harmonic motion and the pendulum">Movimiento armónico y péndulo</span> <small>CP 16.1–16.6</small></li>
+                  <li><span data-en="Damping and resonance">Amortiguamiento y resonancia</span> <small>CP 16.7, 16.8</small></li>
+                  <li><span data-en="Waves and superposition">Ondas y superposición</span> <small>CP 16.9–16.11</small></li>
+                  <li><span data-en="Sound, decibels and the Doppler effect">Sonido, decibeles y efecto Doppler</span> <small>CP 17.1–17.5</small></li>
+                  <li><span data-en="Ultrasound">Ultrasonido</span> <small>CP 17.7</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i8">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-bolt" aria-hidden="true"></i></span><div><h2 data-en="8. Electricity and circuits">8. Electricidad y circuitos</h2><a class="nw-code" href="#codigos">FISI 3172</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Charge, electric field and Gauss’s law">Carga, campo eléctrico y ley de Gauss</span> <small>CP 18; Serway 15.8</small></li>
+                  <li><span data-en="Potential and capacitors">Potencial y capacitores</span> <small>CP 19</small></li>
+                  <li><span data-en="Resistance, power and electrical safety">Resistencia, potencia y seguridad eléctrica</span> <small>CP 20.1–20.6</small></li>
+                  <li><span data-en="Direct-current circuits and Kirchhoff’s rules">Circuitos de corriente directa y leyes de Kirchhoff</span> <small>CP 21.1–21.5</small></li>
+                  <li><span data-en="RC circuits">Circuitos RC</span> <small>CP 21.6</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i9">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-magnet" aria-hidden="true"></i></span><div><h2 data-en="9. Magnetism, induction and alternating current">9. Magnetismo, inducción y corriente alterna</h2><a class="nw-code" href="#codigos">FISI 3172</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Magnetic force, motors and the Hall effect">Fuerza magnética, motores y efecto Hall</span> <small>CP 22.1–22.8</small></li>
+                  <li><span data-en="Fields of currents and Ampère’s law">Campos de corrientes y ley de Ampère</span> <small>CP 22.9–22.11</small></li>
+                  <li><span data-en="Induction, generators and transformers">Inducción, generadores y transformadores</span> <small>CP 23.1–23.8</small></li>
+                  <li><span data-en="RL and RLC circuits">Circuitos RL y RLC</span> <small>CP 23.9–23.12</small></li>
+                  <li><span data-en="Electromagnetic waves">Ondas electromagnéticas</span> <small>CP 24</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="i10">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-lightbulb-o" aria-hidden="true"></i></span><div><h2 data-en="10. Optics and applied modern physics">10. Óptica y física moderna aplicada</h2><a class="nw-code" href="#codigos">FISI 3172</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Reflection, refraction and optical fibre">Reflexión, refracción y fibra óptica</span> <small>CP 25.1–25.5</small></li>
+                  <li><span data-en="Lenses, mirrors and instruments">Lentes, espejos e instrumentos</span> <small>CP 25.6, 25.7, 26</small></li>
+                  <li><span data-en="Interference, diffraction and resolution">Interferencia, difracción y resolución</span> <small>CP 27</small></li>
+                  <li><span data-en="Relativity and quantization in technology">Relatividad y cuantización en la tecnología</span> <small>CP 28, 29</small></li>
+                  <li><span data-en="Atoms, lasers, nuclei and nuclear energy">Átomos, láseres, núcleo y energía nuclear</span> <small>CP 30, 31, 32.5, 32.6</small></li>
+               </ol>
+            </section>
+         </div>
+         <div class="nw-areas" data-for="fis">
+            <section class="nw-area lab-panel" id="f1">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-book" aria-hidden="true"></i></span><div><h2 data-en="1. General physics, a review with calculus">1. Física general, repaso con cálculo</h2><a class="nw-code" href="#codigos">FISI 3161, 3162</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Mechanics">Mecánica</span> <small>Hewitt 2–10</small></li>
+                  <li><span data-en="Matter, heat and waves">Materia, calor y ondas</span> <small>Hewitt 11–21</small></li>
+                  <li><span data-en="Electricity, magnetism and light">Electricidad, magnetismo y luz</span> <small>Hewitt 22–31</small></li>
+                  <li><span data-en="Atom, nucleus and relativity">Átomo, núcleo y relatividad</span> <small>Hewitt 32–36</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f2">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-superscript" aria-hidden="true"></i></span><div><h2 data-en="2. Mathematical methods">2. Métodos matemáticos</h2><a class="nw-code" href="#codigos">MATE 3063, 4009, 4031</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Vector spaces, matrices and eigenvalues">Espacios vectoriales, matrices y valores propios</span> <small>Hassani 2–6</small></li>
+                  <li><span data-en="Hilbert spaces and orthogonal polynomials">Espacios de Hilbert y polinomios ortogonales</span> <small>Hassani 7, 8</small></li>
+                  <li><span data-en="Fourier series and transform">Series y transformada de Fourier</span> <small>Hassani 9</small></li>
+                  <li><span data-en="Complex variables and residues">Variable compleja y residuos</span> <small>Hassani 10, 11</small></li>
+                  <li><span data-en="Differential equations and separation of variables">Ecuaciones diferenciales y separación de variables</span> <small>Hassani 13, 14, 19</small></li>
+                  <li><span data-en="Green’s functions">Funciones de Green</span> <small>Hassani 20–22</small></li>
+                  <li><span data-en="Tensors and groups">Tensores y grupos</span> <small>Hassani 23, 24, 26</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f3">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-rocket" aria-hidden="true"></i></span><div><h2 data-en="3. Newtonian mechanics">3. Mecánica newtoniana</h2><a class="nw-code" href="#codigos">FISI 4051</a></div></div>
+               <ol class="nw-topics">
+                  <li><a class="nw-link" href="mecanica-segunda-ley.html" data-en="Newton’s laws and polar coordinates">Leyes de Newton y coordenadas polares</a> <span data-done-for="segunda-ley" hidden><span data-en="(studied ✓)">(estudiada ✓)</span></span> <small>Taylor 1</small></li>
+                  <li><span data-en="Drag and charges in magnetic fields">Arrastre y cargas en campos magnéticos</span> <small>Taylor 2</small></li>
+                  <li><span data-en="Linear and angular momentum">Momento lineal y momento angular</span> <small>Taylor 3</small></li>
+                  <li><span data-en="Energy and conservative forces">Energía y fuerzas conservativas</span> <small>Taylor 4</small></li>
+                  <li><span data-en="Damped and driven oscillators">Osciladores amortiguados y forzados</span> <small>Taylor 5</small></li>
+                  <li><span data-en="Central forces and the Kepler problem">Fuerzas centrales y problema de Kepler</span> <small>Taylor 8; Goldstein 3</small></li>
+                  <li><span data-en="Non-inertial frames and Coriolis">Marcos no inerciales y Coriolis</span> <small>Taylor 9; Fetter 2</small></li>
+                  <li><span data-en="Scattering and cross section">Dispersión y sección eficaz</span> <small>Taylor 14</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f4">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-cogs" aria-hidden="true"></i></span><div><h2 data-en="4. Analytical mechanics">4. Mecánica analítica</h2><a class="nw-code" href="#codigos">FISI 4052</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Calculus of variations">Cálculo de variaciones</span> <small>Taylor 6</small></li>
+                  <li><span data-en="Lagrange’s equations and constraints">Ecuaciones de Lagrange y ligaduras</span> <small>Taylor 7; Goldstein 1, 2; Fetter 3</small></li>
+                  <li><span data-en="Symmetries and Noether’s theorem">Simetrías y teorema de Noether</span> <small>Taylor 7.8; Goldstein 2.6, 12.7</small></li>
+                  <li><span data-en="Rigid bodies and Euler’s equations">Cuerpo rígido y ecuaciones de Euler</span> <small>Taylor 10; Goldstein 4, 5; Fetter 5</small></li>
+                  <li><span data-en="Coupled oscillations and normal modes">Oscilaciones acopladas y modos normales</span> <small>Taylor 11; Goldstein 6; Fetter 4</small></li>
+                  <li><span data-en="Hamilton’s equations and phase space">Ecuaciones de Hamilton y espacio fase</span> <small>Taylor 13; Goldstein 8</small></li>
+                  <li><span data-en="Canonical transformations and Poisson brackets">Transformaciones canónicas y corchetes de Poisson</span> <small>Goldstein 9</small></li>
+                  <li><span data-en="Hamilton–Jacobi and action-angle variables">Hamilton-Jacobi y variables acción-ángulo</span> <small>Goldstein 10; Fetter 6</small></li>
+                  <li><span data-en="Perturbation theory">Teoría de perturbaciones</span> <small>Goldstein 11</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f5">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-random" aria-hidden="true"></i></span><div><h2 data-en="5. Chaos and continuous media">5. Caos y medios continuos</h2><a class="nw-code" href="#codigos">FISI 4020, 5045</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Nonlinear dynamics and chaos">Dinámica no lineal y caos</span> <small>Taylor 12</small></li>
+                  <li><span data-en="Strings and membranes">Cuerdas y membranas</span> <small>Taylor 16; Fetter 7, 8</small></li>
+                  <li><span data-en="Sound and surface waves in fluids">Sonido y ondas superficiales en fluidos</span> <small>Fetter 9, 10</small></li>
+                  <li><span data-en="Heat conduction">Conducción de calor</span> <small>Fetter 11</small></li>
+                  <li><span data-en="Viscous fluids and Navier–Stokes">Fluidos viscosos y Navier-Stokes</span> <small>Fetter 12</small></li>
+                  <li><span data-en="Elasticity">Elasticidad</span> <small>Taylor 16; Fetter 13</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f6">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-clock-o" aria-hidden="true"></i></span><div><h2 data-en="6. Special relativity">6. Relatividad especial</h2><a class="nw-code" href="#codigos">FISI 4117</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Lorentz transformations">Transformaciones de Lorentz</span> <small>Taylor 15.1–15.7; Goldstein 7</small></li>
+                  <li><span data-en="Space-time and four-vectors">Espacio-tiempo y cuadrivectores</span> <small>Taylor 15.8–15.11</small></li>
+                  <li><span data-en="Relativistic dynamics and collisions">Dinámica relativista y colisiones</span> <small>Taylor 15.12–15.16</small></li>
+                  <li><span data-en="Covariant electrodynamics">Electrodinámica covariante</span> <small>Zangwill 22; Jackson 11, 12</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f7">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-magnet" aria-hidden="true"></i></span><div><h2 data-en="7. Electrostatics and magnetostatics">7. Electrostática y magnetostática</h2><a class="nw-code" href="#codigos">FISI 4071</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Maxwell’s equations as a starting point">Ecuaciones de Maxwell, punto de partida</span> <small>Zangwill 1, 2</small></li>
+                  <li><span data-en="Electrostatics and multipoles">Electrostática y multipolos</span> <small>Zangwill 3, 4; Jackson 1, 4</small></li>
+                  <li><span data-en="Conductors and dielectrics">Conductores y dieléctricos</span> <small>Zangwill 5, 6</small></li>
+                  <li><span data-en="Laplace’s equation">Ecuación de Laplace</span> <small>Zangwill 7; Jackson 2, 3</small></li>
+                  <li><span data-en="Images and Green’s functions">Imágenes y funciones de Green</span> <small>Zangwill 8; Jackson 1–3</small></li>
+                  <li><span data-en="Steady currents">Corrientes estacionarias</span> <small>Zangwill 9</small></li>
+                  <li><span data-en="Magnetostatics and magnetic matter">Magnetostática y materia magnética</span> <small>Zangwill 10–13; Jackson 5</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f8">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-bolt" aria-hidden="true"></i></span><div><h2 data-en="8. Electrodynamics and radiation">8. Electrodinámica y radiación</h2><a class="nw-code" href="#codigos">FISI 4078</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Quasistatic fields">Campos cuasiestáticos</span> <small>Zangwill 14</small></li>
+                  <li><span data-en="Potentials, gauge and conservation laws">Potenciales, gauge y leyes de conservación</span> <small>Zangwill 15; Jackson 6</small></li>
+                  <li><span data-en="Waves in vacuum and in matter">Ondas en vacío y en medios</span> <small>Zangwill 16–18; Jackson 7</small></li>
+                  <li><span data-en="Waveguides and cavities">Guías de onda y cavidades</span> <small>Zangwill 19; Jackson 8</small></li>
+                  <li><span data-en="Retardation and radiation">Retardo y radiación</span> <small>Zangwill 20; Jackson 9</small></li>
+                  <li><span data-en="Scattering and diffraction">Dispersión y difracción</span> <small>Zangwill 21; Jackson 9</small></li>
+                  <li><span data-en="Accelerated charges and synchrotron radiation">Cargas aceleradas y sincrotrón</span> <small>Zangwill 23; Jackson 14</small></li>
+                  <li><span data-en="Plasmas and magnetohydrodynamics">Plasmas y magnetohidrodinámica</span> <small>Jackson 10</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f9">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-eye" aria-hidden="true"></i></span><div><h2 data-en="9. Optics">9. Óptica</h2><a class="nw-code" href="#codigos">FISI 4017</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Light as an electromagnetic wave">La luz como onda electromagnética</span> <small>Hecht 3; Zangwill 16</small></li>
+                  <li><span data-en="Reflection, refraction and propagation">Reflexión, refracción y propagación</span> <small>Hecht 4; UP3 1; Zangwill 17</small></li>
+                  <li><span data-en="Geometrical optics and instruments">Óptica geométrica e instrumentos</span> <small>Hecht 5, 6; UP3 2</small></li>
+                  <li><span data-en="Polarization and birefringence">Polarización y birrefringencia</span> <small>Hecht 8</small></li>
+                  <li><span data-en="Interference and interferometers">Interferencia e interferómetros</span> <small>Hecht 9; UP3 3</small></li>
+                  <li><span data-en="Fraunhofer and Fresnel diffraction">Difracción de Fraunhofer y de Fresnel</span> <small>Hecht 10; UP3 4</small></li>
+                  <li><span data-en="Fourier optics and coherence">Óptica de Fourier y coherencia</span> <small>Hecht 11, 12</small></li>
+                  <li><span data-en="Lasers">Láseres</span> <small>Hecht 13; Svelto 1, 2</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f10">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-asterisk" aria-hidden="true"></i></span><div><h2 data-en="10. Modern physics">10. Física moderna</h2><a class="nw-code" href="#codigos">FISI 4105</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Blackbody, photoelectric and Compton effects">Cuerpo negro, efecto fotoeléctrico y Compton</span> <small>UP3 6.1–6.3</small></li>
+                  <li><span data-en="Bohr model and atomic spectra">Modelo de Bohr y espectros atómicos</span> <small>UP3 6.4, 8.5</small></li>
+                  <li><span data-en="Matter waves and uncertainty">Ondas de materia e incertidumbre</span> <small>UP3 6.5, 6.6, 7.2</small></li>
+                  <li><span data-en="Schrödinger equation in one dimension">Ecuación de Schrödinger en una dimensión</span> <small>UP3 7</small></li>
+                  <li><span data-en="Hydrogen atom and spin">Átomo de hidrógeno y espín</span> <small>UP3 8.1–8.3</small></li>
+                  <li><span data-en="Exclusion and the periodic table">Exclusión y tabla periódica</span> <small>UP3 8.4</small></li>
+                  <li><span data-en="Molecules: bonds and spectra">Moléculas: enlaces y espectros</span> <small>UP3 9.1, 9.2</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f11">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-adjust" aria-hidden="true"></i></span><div><h2 data-en="11. Quantum mechanics I">11. Mecánica cuántica I</h2><a class="nw-code" href="#codigos">FISI 4063</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Stern–Gerlach and the state space">Stern-Gerlach y espacio de estados</span> <small>Sakurai 1.1–1.3; Shankar 1</small></li>
+                  <li><span data-en="Postulates, measurement and uncertainty">Postulados, medición e incertidumbre</span> <small>Shankar 4, 9; Sakurai 1.4</small></li>
+                  <li><span data-en="Position, momentum and wave functions">Posición, momento y funciones de onda</span> <small>Sakurai 1.6, 1.7</small></li>
+                  <li><span data-en="Time evolution: Schrödinger and Heisenberg">Evolución temporal: Schrödinger y Heisenberg</span> <small>Sakurai 2.1, 2.2</small></li>
+                  <li><span data-en="Wells, barriers and tunnelling">Pozos, barreras y efecto túnel</span> <small>Shankar 5; Sakurai 2.5</small></li>
+                  <li><span data-en="Harmonic oscillator">Oscilador armónico</span> <small>Shankar 7; Sakurai 2.3</small></li>
+                  <li><span data-en="Angular momentum">Momento angular</span> <small>Shankar 12; Sakurai 3.1, 3.5, 3.6</small></li>
+                  <li><span data-en="Hydrogen atom">Átomo de hidrógeno</span> <small>Shankar 13; Sakurai 3.7</small></li>
+                  <li><span data-en="Spin">Espín</span> <small>Shankar 14; Sakurai 3.2</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f12">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-code-fork" aria-hidden="true"></i></span><div><h2 data-en="12. Quantum mechanics II">12. Mecánica cuántica II</h2><a class="nw-code" href="#codigos">FISI 4064</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Addition of angular momenta and tensor operators">Suma de momentos angulares y operadores tensoriales</span> <small>Sakurai 3.8, 3.11; Shankar 15</small></li>
+                  <li><span data-en="Symmetries, parity and time reversal">Simetrías, paridad e inversión temporal</span> <small>Sakurai 4; Shankar 11</small></li>
+                  <li><span data-en="Identical particles and the helium atom">Partículas idénticas y átomo de helio</span> <small>Sakurai 7.1–7.4; Shankar 10</small></li>
+                  <li><span data-en="Time-independent perturbation theory">Perturbaciones independientes del tiempo</span> <small>Sakurai 5.1, 5.2; Shankar 17</small></li>
+                  <li><span data-en="Fine structure and the Zeeman effect">Estructura fina y efecto Zeeman</span> <small>Sakurai 5.3</small></li>
+                  <li><span data-en="Variational method and WKB">Método variacional y WKB</span> <small>Shankar 16; Sakurai 5.4</small></li>
+                  <li><span data-en="Time-dependent perturbations and radiation">Perturbaciones dependientes del tiempo y radiación</span> <small>Sakurai 5.5–5.8; Shankar 18</small></li>
+                  <li><span data-en="Scattering theory">Teoría de dispersión</span> <small>Sakurai 6; Shankar 19</small></li>
+                  <li><span data-en="Density matrix and Bell’s inequality">Matriz de densidad y desigualdad de Bell</span> <small>Sakurai 3.4, 3.10</small></li>
+                  <li><span data-en="Path integrals">Integrales de camino</span> <small>Shankar 8, 21; Sakurai 2.6</small></li>
+                  <li><span data-en="Dirac equation">Ecuación de Dirac</span> <small>Sakurai 8; Shankar 20</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f13">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-fire" aria-hidden="true"></i></span><div><h2 data-en="13. Thermodynamics">13. Termodinámica</h2><a class="nw-code" href="#codigos">FISI 4057</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Temperature, heat and the ideal gas">Temperatura, calor y gas ideal</span> <small>Blundell 1, 2</small></li>
+                  <li><span data-en="Kinetic theory of gases">Teoría cinética de los gases</span> <small>Blundell 5–8</small></li>
+                  <li><span data-en="Transport and thermal diffusion">Transporte y difusión térmica</span> <small>Blundell 9, 10</small></li>
+                  <li><span data-en="First law">Primera ley</span> <small>Blundell 11, 12</small></li>
+                  <li><span data-en="Second law and heat engines">Segunda ley y máquinas térmicas</span> <small>Blundell 13</small></li>
+                  <li><span data-en="Entropy and information">Entropía e información</span> <small>Blundell 14, 15</small></li>
+                  <li><span data-en="Potentials and Maxwell relations">Potenciales y relaciones de Maxwell</span> <small>Blundell 16, 17</small></li>
+                  <li><span data-en="Third law">Tercera ley</span> <small>Blundell 18</small></li>
+                  <li><span data-en="Real gases and phase changes">Gases reales y cambios de fase</span> <small>Blundell 26–28</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f14">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-bar-chart-o" aria-hidden="true"></i></span><div><h2 data-en="14. Statistical physics">14. Física estadística</h2><a class="nw-code" href="#codigos">FISI 4057</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Review of thermodynamics">Repaso de termodinámica</span> <small>Ortín B</small></li>
+                  <li><span data-en="Microcanonical ensemble">Colectividad microcanónica</span> <small>Ortín 2, 6; Pathria 1, 2</small></li>
+                  <li><span data-en="Canonical ensemble and equipartition">Colectividad canónica y equipartición</span> <small>Ortín 3; Pathria 3</small></li>
+                  <li><span data-en="Grand canonical ensemble">Colectividad macrocanónica</span> <small>Ortín 4; Pathria 4</small></li>
+                  <li><span data-en="Quantum statistics">Estadística cuántica</span> <small>Ortín 5; Pathria 5, 6</small></li>
+                  <li><span data-en="Paramagnetism, solids and molecules">Paramagnetismo, sólidos y moléculas</span> <small>Ortín 9, 10, 12</small></li>
+                  <li><span data-en="Photons and Bose–Einstein condensation">Fotones y condensación de Bose-Einstein</span> <small>Ortín 13, 15; Pathria 7</small></li>
+                  <li><span data-en="Fermi gas">Gas de Fermi</span> <small>Ortín 14; Pathria 8</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f15">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-th" aria-hidden="true"></i></span><div><h2 data-en="15. Solid state">15. Estado sólido</h2><a class="nw-code" href="#codigos">FISI 5037</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Specific heat: Einstein and Debye">Calor específico: Einstein y Debye</span> <small>Simon 2</small></li>
+                  <li><span data-en="Electrons in metals: Drude and Sommerfeld">Electrones en metales: Drude y Sommerfeld</span> <small>Simon 3, 4</small></li>
+                  <li><span data-en="Bonding in solids">Enlaces en los sólidos</span> <small>Simon 6</small></li>
+                  <li><span data-en="Lattice vibrations and phonons">Vibraciones de la red y fonones</span> <small>Simon 9, 10</small></li>
+                  <li><span data-en="Crystal structure and reciprocal lattice">Estructura cristalina y red recíproca</span> <small>Simon 12, 13</small></li>
+                  <li><span data-en="X-ray and neutron diffraction">Difracción de rayos X y de neutrones</span> <small>Simon 14</small></li>
+                  <li><span data-en="Energy bands">Bandas de energía</span> <small>Simon 11, 15, 16</small></li>
+                  <li><span data-en="Semiconductors and devices">Semiconductores y dispositivos</span> <small>Simon 17, 18</small></li>
+                  <li><span data-en="Magnetism in solids">Magnetismo en los sólidos</span> <small>Simon 19–22</small></li>
+                  <li><span data-en="Superconductivity">Superconductividad</span> <small>UP3 9.8</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f16">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-dot-circle-o" aria-hidden="true"></i></span><div><h2 data-en="16. Nuclei and particles">16. Núcleos y partículas</h2><a class="nw-code" href="#codigos">FISI 4871</a></div></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Nuclei and binding energy">Núcleos y energía de enlace</span> <small>UP3 10.1, 10.2</small></li>
+                  <li><span data-en="Radioactivity">Radiactividad</span> <small>UP3 10.3</small></li>
+                  <li><span data-en="Nuclear reactions, fission and fusion">Reacciones nucleares, fisión y fusión</span> <small>UP3 10.4–10.6</small></li>
+                  <li><span data-en="Radiation in medicine and biology">Radiación en medicina y biología</span> <small>UP3 10.7</small></li>
+                  <li><span data-en="Particles and conservation laws">Partículas y leyes de conservación</span> <small>UP3 11.1, 11.2</small></li>
+                  <li><span data-en="Quarks and the standard model">Quarks y modelo estándar</span> <small>UP3 11.3, 11.5</small></li>
+                  <li><span data-en="Accelerators and detectors">Aceleradores y detectores</span> <small>UP3 11.4</small></li>
+                  <li><span data-en="Big Bang and the early universe">Big Bang y universo temprano</span> <small>UP3 11.6, 11.7</small></li>
+               </ol>
+            </section>
+            <section class="nw-area lab-panel" id="f17">
+               <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-signal" aria-hidden="true"></i></span><h2 data-en="17. Advanced topics">17. Temas avanzados</h2></div>
+               <ol class="nw-topics">
+                  <li><span data-en="Interacting systems">Sistemas con interacción</span> <small>Pathria 9, 10</small></li>
+                  <li><span data-en="Phase transitions and the Ising model">Transiciones de fase y modelo de Ising</span> <small>Pathria 11, 12</small></li>
+                  <li><span data-en="Renormalization group and fluctuations">Grupo de renormalización y fluctuaciones</span> <small>Pathria 13, 14</small></li>
+               </ol>
+            </section>
+         </div>
+      </div></section>
+      <section class="nw-section nw-alt" id="codigos"><div class="container">
+         <h2 class="frsm-title" data-en="RUM &lt;span>course codes&lt;/span>">Códigos <span>de los cursos del RUM</span></h2>
+         <p class="frsm-lead" data-en="If you study at the University of Puerto Rico at Mayagüez, use this table to find your course. The codes, credits and requirements come from the &lt;a class=&quot;nw-link&quot; href=&quot;https://www.uprm.edu/asuntosacademicos/wp-content/uploads/sites/45/2025/11/Catalogo-Subgraduado-2025-2026.pdf&quot;>2025-2026 undergraduate catalogue&lt;/a>.">Si estudias en el Recinto Universitario de Mayagüez, usa esta tabla para encontrar tu curso. Los códigos, créditos y requisitos son del <a class="nw-link" href="https://www.uprm.edu/asuntosacademicos/wp-content/uploads/sites/45/2025/11/Catalogo-Subgraduado-2025-2026.pdf">catálogo subgraduado 2025-2026</a>.</p>
+         <h3 data-en="Introductory courses and their labs">Cursos básicos y sus laboratorios</h3>
+            <div class="nw-tablewrap" tabindex="0" role="region" aria-label="Cursos básicos y sus laboratorios" data-en-aria-label="Introductory courses and their labs"><table class="nw-table nw-codes">
+               <thead><tr><th data-en="Code">Código</th><th data-en="Course">Curso</th><th data-en="Credits">Créditos</th><th data-en="Requirements">Requisitos</th><th data-en="In Newtonia">En Newtonia</th></tr></thead>
+               <tbody>
+                  <tr><td><b>FISI 3171</b></td><td data-en="Physics I">Física I</td><td>4</td><td data-en="MATE 3031, 3183 or 3144">MATE 3031, 3183 o 3144</td><td><a class="nw-link" href="#i1" data-en="Engineering 1–7">Ingeniería 1–7</a></td></tr>
+                  <tr><td><b>FISI 3172</b></td><td data-en="Physics II">Física II</td><td>4</td><td data-en="FISI 3171 or 3161">FISI 3171 o 3161</td><td><a class="nw-link" href="#i8" data-en="Engineering 8–10">Ingeniería 8–10</a></td></tr>
+                  <tr><td><b>FISI 3173</b></td><td data-en="Physics Laboratory I">Laboratorio de Física I</td><td>1</td><td data-en="Corequisite: FISI 3171 or 3161">Correquisito: FISI 3171 o 3161</td><td><a class="nw-link" href="laboratorios.html#lab1" data-en="Lab I">Laboratorio I</a></td></tr>
+                  <tr><td><b>FISI 3174</b></td><td data-en="Physics Laboratory II">Laboratorio de Física II</td><td>1</td><td data-en="FISI 3173 or 3163. Corequisite: FISI 3172 or 3162">FISI 3173 o 3163. Correquisito: FISI 3172 o 3162</td><td><a class="nw-link" href="laboratorios.html#lab2" data-en="Lab II">Laboratorio II</a></td></tr>
+                  <tr><td><b>FISI 3161</b></td><td data-en="General Physics I">Física General I</td><td>4</td><td data-en="MATE 3031 or 3183">MATE 3031 o 3183</td><td><a class="nw-link" href="#f1" data-en="Physics 1">Física 1</a></td></tr>
+                  <tr><td><b>FISI 3162</b></td><td data-en="General Physics II">Física General II</td><td>4</td><td data-en="FISI 3161 or 3171">FISI 3161 o 3171</td><td><a class="nw-link" href="#f1" data-en="Physics 1">Física 1</a></td></tr>
+                  <tr><td><b>FISI 3163</b></td><td data-en="Laboratory of General Physics I">Laboratorio de Física General I</td><td>1</td><td data-en="Corequisite: FISI 3161 or 3171">Correquisito: FISI 3161 o 3171</td><td><a class="nw-link" href="laboratorios.html#lab1" data-en="Lab I">Laboratorio I</a></td></tr>
+                  <tr><td><b>FISI 3164</b></td><td data-en="Laboratory of General Physics II">Laboratorio de Física General II</td><td>1</td><td data-en="FISI 3163 or 3173. Corequisite: FISI 3162 or 3172">FISI 3163 o 3173. Correquisito: FISI 3162 o 3172</td><td><a class="nw-link" href="laboratorios.html#lab2" data-en="Lab II">Laboratorio II</a></td></tr>
+                  <tr><td><b>FISI 3153</b></td><td data-en="Modern College Physics Laboratory I">Laboratorio de Física Moderna de Colegio I</td><td>1</td><td data-en="Corequisite: FISI 3151">Correquisito: FISI 3151</td><td><a class="nw-link" href="laboratorios.html#lab1" data-en="Lab I">Laboratorio I</a></td></tr>
+                  <tr><td><b>FISI 3154</b></td><td data-en="Modern College Physics Laboratory II">Laboratorio de Física Moderna de Colegio II</td><td>1</td><td data-en="FISI 3153. Corequisite: FISI 3152">FISI 3153. Correquisito: FISI 3152</td><td><a class="nw-link" href="laboratorios.html#lab2" data-en="Lab II">Laboratorio II</a></td></tr>
+               </tbody></table></div>
+         <h3 data-en="Intermediate and advanced courses">Cursos intermedios y avanzados</h3>
+            <div class="nw-tablewrap" tabindex="0" role="region" aria-label="Cursos intermedios y avanzados" data-en-aria-label="Intermediate and advanced courses"><table class="nw-table nw-codes">
+               <thead><tr><th data-en="Code">Código</th><th data-en="Course">Curso</th><th data-en="Credits">Créditos</th><th data-en="Requirements">Requisitos</th><th data-en="In Newtonia">En Newtonia</th></tr></thead>
+               <tbody>
+                  <tr><td><b>FISI 4051</b></td><td data-en="Intermediate Mechanics">Mecánica Intermedia</td><td>3</td><td data-en="(FISI 3162 or 3172) and (MATE 3063 or 3185)">(FISI 3162 o 3172) y (MATE 3063 o 3185)</td><td><a class="nw-link" href="#f3" data-en="Physics 3">Física 3</a></td></tr>
+                  <tr><td><b>FISI 4052</b></td><td data-en="Dynamics">Dinámica</td><td>3</td><td data-en="FISI 4051">FISI 4051</td><td><a class="nw-link" href="#f4" data-en="Physics 4">Física 4</a></td></tr>
+                  <tr><td><b>FISI 4020</b></td><td data-en="Physics of Waves">Física de Ondas</td><td>3</td><td data-en="Corequisite: MATE 4009 or 4145">Correquisito: MATE 4009 o 4145</td><td><a class="nw-link" href="#f5" data-en="Physics 5">Física 5</a></td></tr>
+                  <tr><td><b>FISI 5045</b></td><td data-en="Physics of Fluids">Física de Fluidos</td><td>3</td><td data-en="MATE 4009, FISI 3152 and authorization">MATE 4009, FISI 3152 y autorización</td><td><a class="nw-link" href="#f5" data-en="Physics 5">Física 5</a></td></tr>
+                  <tr><td><b>FISI 4117</b></td><td data-en="Introduction to Relativity">Introducción a la Relatividad</td><td>3</td><td data-en="FISI 3152, 3162 or 3172, or authorization">FISI 3152, 3162 o 3172, o autorización</td><td><a class="nw-link" href="#f6" data-en="Physics 6">Física 6</a></td></tr>
+                  <tr><td><b>FISI 4071</b></td><td data-en="Electricity and Magnetism">Electricidad y Magnetismo</td><td>3</td><td data-en="(MATE 3063 or 3185) and (FISI 3162 or 3172)">(MATE 3063 o 3185) y (FISI 3162 o 3172)</td><td><a class="nw-link" href="#f7" data-en="Physics 7">Física 7</a></td></tr>
+                  <tr><td><b>FISI 4078</b></td><td data-en="Introduction to Classical Electrodynamics">Introducción a Electrodinámica Clásica</td><td>3</td><td data-en="MATE 4009 and FISI 4071">MATE 4009 y FISI 4071</td><td><a class="nw-link" href="#f8" data-en="Physics 8">Física 8</a></td></tr>
+                  <tr><td><b>FISI 4057</b></td><td data-en="Thermal Physics">Física Termal</td><td>3</td><td data-en="(FISI 3162, 3172 or 3012) and (MATE 3063 or 3185)">(FISI 3162, 3172 o 3012) y (MATE 3063 o 3185)</td><td><a class="nw-link" href="#f13" data-en="Physics 13–14">Física 13–14</a></td></tr>
+                  <tr><td><b>FISI 4017</b></td><td data-en="Optics">Óptica</td><td>3</td><td data-en="FISI 3162 or 3172">FISI 3162 o 3172</td><td><a class="nw-link" href="#f9" data-en="Physics 9">Física 9</a></td></tr>
+                  <tr><td><b>FISI 4105</b></td><td data-en="Modern Physics">Física Moderna</td><td>3</td><td data-en="FISI 3162 or 3172, or (FISI 4106 and 4107), or authorization">FISI 3162 o 3172, o (FISI 4106 y 4107), o autorización</td><td><a class="nw-link" href="#f10" data-en="Physics 10">Física 10</a></td></tr>
+                  <tr><td><b>FISI 4063</b></td><td data-en="Quantum Mechanics I">Mecánica Cuántica I</td><td>3</td><td data-en="(FISI 4052 and MATE 4009) or authorization">(FISI 4052 y MATE 4009) o autorización</td><td><a class="nw-link" href="#f11" data-en="Physics 11">Física 11</a></td></tr>
+                  <tr><td><b>FISI 4064</b></td><td data-en="Quantum Mechanics II">Mecánica Cuántica II</td><td>3</td><td data-en="FISI 4063">FISI 4063</td><td><a class="nw-link" href="#f12" data-en="Physics 12">Física 12</a></td></tr>
+                  <tr><td><b>FISI 5037</b></td><td data-en="Introduction to Solid State Physics">Introducción a la Física del Estado Sólido</td><td>3</td><td data-en="Corequisites: FISI 4063 and 4057, or authorization">Correquisitos: FISI 4063 y 4057, o autorización</td><td><a class="nw-link" href="#f15" data-en="Physics 15">Física 15</a></td></tr>
+                  <tr><td><b>FISI 4871</b></td><td data-en="Introduction to Elementary Particle Physics">Introducción a la Física de Partículas Elementales</td><td>3</td><td data-en="FISI 4105. Corequisite: FISI 4063">FISI 4105. Correquisito: FISI 4063</td><td><a class="nw-link" href="#f16" data-en="Physics 16">Física 16</a></td></tr>
+                  <tr><td><b>FISI 4076</b></td><td data-en="Intermediate Laboratory I">Laboratorio Intermedio I</td><td>2</td><td data-en="FISI 3164, 3174 or 4049">FISI 3164, 3174 o 4049</td><td><span data-en="No module yet">Sin módulo todavía</span></td></tr>
+                  <tr><td><b>FISI 4077</b></td><td data-en="Intermediate Laboratory II">Laboratorio Intermedio II</td><td>2</td><td data-en="FISI 4076">FISI 4076</td><td><span data-en="No module yet">Sin módulo todavía</span></td></tr>
+               </tbody></table></div>
+         <p class="nw-codenote" data-en="The match with the modules is approximate: it is based on the catalogue descriptions and is not official. Check the requirements in the catalogue before you enrol.">La correspondencia con los módulos es aproximada: está hecha a partir de las descripciones del catálogo y no es oficial. Confirma los requisitos en el catálogo antes de matricularte.</p>
+      </div></section>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=1.3"></script>
+   <script src="js/frsm.js?v=1.3"></script>
+   <script src="js/newtonia.js?v=1.3"></script>
+</body>
+</html>
