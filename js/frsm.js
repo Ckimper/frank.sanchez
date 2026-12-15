@@ -54,11 +54,11 @@ var GOATCOUNTER_CODE = '';
 
    /* Mark the current page in the menu */
    var page = location.pathname.split('/').pop() || 'index.html';
-   if (/^mecanica-.*\.html$/.test(page)) page = 'mecanica.html';   /* lessons belong to their area */
+   var inside = /^mecanica.*\.html$/.test(page); if (inside) page = 'cursos.html';   /* modules and lessons belong to Courses */
    document.querySelectorAll('.navbar-nav .nav-link').forEach(function (a) {
       if (a.getAttribute('href') === page) {
          a.classList.add('active');
-         a.setAttribute('aria-current', 'page');
+         a.setAttribute('aria-current', inside ? 'true' : 'page');
       }
    });
 

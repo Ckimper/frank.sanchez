@@ -7,12 +7,12 @@
    <meta name="description" content="Lección de segunda ley de Newton con simulador de plano inclinado, ejemplo resuelto, problemas y autoevaluación.">
    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
    <link rel="stylesheet" href="css/bootstrap.min.css">
-   <link rel="stylesheet" href="css/style.css?v=1.3">
-   <link rel="stylesheet" href="css/responsive.css?v=1.3">
+   <link rel="stylesheet" href="css/style.css?v=1.4">
+   <link rel="stylesheet" href="css/responsive.css?v=1.4">
    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-   <link rel="stylesheet" href="css/frsm2.css?v=1.3">
-   <link rel="stylesheet" href="css/newtonia.css?v=1.3">
+   <link rel="stylesheet" href="css/frsm2.css?v=1.4">
+   <link rel="stylesheet" href="css/newtonia.css?v=1.4">
    <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
    <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
 </head>
@@ -25,7 +25,6 @@
             <div class="collapse navbar-collapse" id="menu">
                <ul class="navbar-nav ml-auto">
                   <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
-                  <li class="nav-item"><a class="nav-link" href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
                   <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
                   <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
                </ul>
@@ -47,9 +46,13 @@
       </div>
    </nav>
    <main class="nw-main">
-<header class="nw-head"><div class="container">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="mecanica.html"><span data-for="ing"><span data-en="Motion and forces">Movimiento y fuerzas</span></span><span data-for="fis"><span data-en="Newtonian mechanics">Mecánica newtoniana</span></span></a></p>
          <h1 class="frsm-title" data-en="Newton’s &lt;span>second law&lt;/span>">Segunda ley <span>de Newton</span></h1>
          <p class="frsm-lead" data-en="By the end you will be able to draw a free-body diagram, write the second law in components and decide whether a body with friction moves or not. You need vectors and derivatives.">Al terminar podrás dibujar un diagrama de cuerpo libre, plantear la segunda ley por componentes y decidir si un cuerpo con fricción se mueve o no. Necesitas vectores y derivadas.</p>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:92;--f:9;background-image:url(animaciones-newton/newton-principia-sprites.png)"></div></div>
       </div></header>
       <div class="container nw-lesson">
          <div class="nw-body">
@@ -285,8 +288,9 @@
                <h2 class="sf-h" data-en="Contents">Contenido</h2>
                <ul class="sf-links">
                   <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
-                  <li><a href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
                   <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
                </ul>
             </div>
          </div>
@@ -300,11 +304,11 @@
 
    <script src="js/jquery.min.js"></script>
    <script src="js/bootstrap.bundle.min.js"></script>
-   <script src="js/i18n.js?v=1.3"></script>
-   <script src="js/frsm.js?v=1.3"></script>
+   <script src="js/i18n.js?v=1.4"></script>
+   <script src="js/frsm.js?v=1.4"></script>
    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-   <script src="js/newtonia.js?v=1.3"></script>
-   <script src="js/sim-plano.js?v=1.3"></script>
+   <script src="js/newtonia.js?v=1.4"></script>
+   <script src="js/sim-plano.js?v=1.4"></script>
 </body>
 </html>

@@ -74,11 +74,31 @@
                li.hidden = !ok; hit = hit || ok;
             });
             a.hidden = !hit; any = any || hit;
+            var inIndex = document.querySelector('.nw-index a[href="#' + a.id + '"]'); if (inIndex) inIndex.parentNode.hidden = !hit;
          });
          document.getElementById('sin-resultados').hidden = any;
       };
       q.addEventListener('input', filter);
       window.frsmI18n.onChange(filter); onVer.push(filter);
+   }
+
+   /* ---------- module index (cursos.html): folded on phones, marks the module on screen ---------- */
+   var index = document.querySelector('.nw-index');
+   if (index) {
+      var wide = window.matchMedia('(min-width: 992px)'), fold = index.querySelector('details');
+      var setFold = function () { fold.open = wide.matches; };
+      setFold(); if (wide.addEventListener) wide.addEventListener('change', setFold);
+      $$('nav a', index).forEach(function (a) { a.addEventListener('click', function () { if (!wide.matches) fold.open = false; }); });
+      var here = function () {
+         var cur = null;
+         $$('.nw-area').forEach(function (s) { if (s.offsetParent && s.getBoundingClientRect().top < 220) cur = s.id; });
+         $$('nav a', index).forEach(function (a) {
+            var on = a.getAttribute('href') === '#' + cur; if (on === a.classList.contains('on')) return;
+            a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+            if (on && wide.matches) { var n = index, t = a.offsetTop; if (t < n.scrollTop + 60 || t > n.scrollTop + n.clientHeight - 60) n.scrollTop = t - n.clientHeight / 2; }
+         });
+      };
+      window.addEventListener('scroll', here, { passive: true }); onVer.push(here); here();
    }
 
    /* ---------- lesson: current section in the tools menu ---------- */
@@ -214,7 +234,7 @@
          var rows = $$('.nw-spectrum ul[data-for="' + root.getAttribute('data-ver') + '"] li');
          var box = svg.getBoundingClientRect(), W = box.width, H = box.height; if (!W) return;
          svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-         var side = Math.min(240, W * 0.62), h = side * 0.866, cx = W * 0.42, top = 14;
+         var side = Math.min(240, W * 0.62), h = side * 0.866, cx = W * (W > 560 ? 0.52 : 0.42), top = 14;
          var y = top + h * 0.56, half = side / 2 * 0.56, xi = cx - half, xo = cx + half;
          var g = '<defs><linearGradient id="haz" gradientUnits="userSpaceOnUse" x1="0" x2="' + xi + '" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#fff"/></linearGradient></defs>' +
             '<line x1="' + (xi - 900) + '" y1="' + (y + 378) + '" x2="' + xi + '" y2="' + y + '" stroke="url(#haz)" stroke-width="5"/>';

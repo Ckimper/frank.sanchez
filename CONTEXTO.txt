@@ -40,12 +40,13 @@ El detalle, tema por tema, está en CHECKLIST.md.
 3. DÓNDE ESTÁ CADA COSA
 
 Versión de trabajo:
-  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.3
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.4
 Versiones anteriores, se conservan sin cambios:
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.3
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.2
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia
 
-Archivos de la versión 1.3:
+Archivos de la versión 1.4:
   index.html                  portada: animaciones, prisma y las tres entradas
   cursos.html                 módulos, lecciones, buscador y códigos del RUM
   laboratorios.html           experimentos de Física I y II
@@ -92,9 +93,14 @@ Ideas para el sitio (documento privado):
   - En la versión 1.3 las animaciones de Newton ocupan el lugar del prisma en
     la portada y van cambiando solas; el prisma con sus enlaces pasa a la
     sección siguiente, "Elige tu tema".
-  - Los cambios nuevos se hacen en la versión 1.3.
+  - En la versión 1.4 todas las páginas abren con una franja oscura y una escena
+    de Newton. Los siete colores del prisma identifican también los módulos en
+    Cursos, que tiene un índice fijo. El menú solo lleva a las secciones: los
+    módulos y las lecciones se alcanzan desde Cursos. El amarillo no se usa como
+    texto sobre blanco, porque no se lee.
+  - Los cambios nuevos se hacen en la versión 1.4.
   - Sitio publicado: https://ckimper.github.io/newtonia/
-    Al cambiar un CSS o JS, subir también el número "?v=1.3" de los enlaces
+    Al cambiar un CSS o JS, subir también el número "?v=1.4" de los enlaces
     en todas las páginas HTML, para que el navegador no use la copia vieja.
   - Cada tema se llena en este orden: documento de teoría, práctica en PDF
     y respuestas.
