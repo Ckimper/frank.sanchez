@@ -1,149 +1,332 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-   <meta charset="utf-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title data-en="Newtonia | University physics">Newtonia | Física universitaria</title>
-   <meta name="description" content="Material de estudio de física universitaria para ingeniería y física: lecciones, simuladores y autoevaluaciones.">
-   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-   <link rel="stylesheet" href="css/bootstrap.min.css">
-   <link rel="stylesheet" href="css/style.css?v=1.4">
-   <link rel="stylesheet" href="css/responsive.css?v=1.4">
-   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
-   <link rel="stylesheet" href="css/frsm2.css?v=1.4">
-   <link rel="stylesheet" href="css/newtonia.css?v=1.4">
-   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
-   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
-</head>
-<body>
-   <div class="header_section header_bg">
-      <div class="container">
-         <nav class="navbar navbar-expand-lg navbar-dark">
-            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="menu">
-               <ul class="navbar-nav ml-auto">
-                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
-                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
-                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
-               </ul>
-            </div>
-         </nav>
-      </div>
-   </div>
-
-   <main class="nw-main">
-<section class="nw-hero nw-home">
+<html lang="en">
+   <head>
+      <!-- basic -->
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <!-- site metas -->
+      <title data-es="Frank Sánchez | Física y Nanomateriales">Frank Sánchez | Physics &amp; Nanomaterials</title>
+      <meta name="description" content="Personal website of Frank R. Sánchez-Monteza, Master's student in Physical Sciences at UPRM. Research on Mn3O4 nanoparticles, thin films and materials characterization.">
+      <meta name="author" content="Frank R. Sánchez-Monteza">
+      <link rel="canonical" href="https://ckimper.github.io/frank.sanchez/">
+      <!-- share preview (WhatsApp, LinkedIn, Facebook, X) -->
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Frank R. Sánchez-Monteza">
+      <meta property="og:title" content="Frank Sánchez | Physics &amp; Nanomaterials">
+      <meta property="og:description" content="Personal website of Frank R. Sánchez-Monteza, Master's student in Physical Sciences at UPRM. Research on Mn3O4 nanoparticles, thin films and materials characterization.">
+      <meta property="og:url" content="https://ckimper.github.io/frank.sanchez/">
+      <meta property="og:image" content="https://ckimper.github.io/frank.sanchez/images/og-image.jpg">
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+      <meta name="twitter:card" content="summary_large_image">
+      <!-- bootstrap css -->
+      <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+      <!-- style css -->
+      <link rel="stylesheet" type="text/css" href="css/style.css">
+      <!-- Responsive-->
+      <link rel="stylesheet" href="css/responsive.css">
+      <!-- fevicon -->
+      <link rel="icon" href="images/fev.jpg" type="image/jpeg" />
+      <!-- Scrollbar Custom CSS -->
+      <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+      <!-- Tweaks for older IEs-->
+      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+      <!-- fonts -->
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+      
+      <!-- FRSM 2.0 styles -->
+      <link rel="stylesheet" href="css/frsm2.css">
+      <script>(function(){var l;try{l=localStorage.getItem('frsm-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^es\b/i.test(navigator.language||'')?'es':'en';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   </head>
+   <body>
+      <!-- header section start -->
+      <div class="header_section">
          <div class="container">
-            <div class="nw-hero-text">
-               <h1 data-en="Study university physics, topic by topic">Estudia física universitaria, tema por tema</h1>
-               <p class="hero-focus" data-en="Lessons with worked examples, simulators you can manipulate and questions to check what you understood.">Lecciones con ejemplos resueltos, simuladores que puedes manipular y preguntas para comprobar lo que entendiste.</p>
-               <a class="hero-btn" href="cursos.html" data-en="See the courses">Ver los cursos</a>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+               <div class="logo"><a href="index.html"><img src="images/logo3.png" alt="FRSM - Home"></a></div>
+               <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" data-es-aria-label="Abrir menú">
+               <span class="navbar-toggler-icon"></span>
+               </button>
+               <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <ul class="navbar-nav ml-auto">
+                     <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html" data-es="Investigación">Research</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="publications.html" data-es="Publicaciones">Publications</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="lab.html">Lab</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="service.html" data-es="Sobre mí">About me</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" data-es="Galería">Gallery</a>
+                     </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="contact.html" data-es="Contacto">Contact</a>
+                     </li>
+                  </ul>
+               </div>
+            </nav>
+         </div>
+         <!-- banner section start -->
+         <div class="banner_section layout_padding">
+            <section class="slide-wrapper">
+               <div class="container-fluid">
+                  <div id="myCarousel" class="carousel slide" data-ride="carousel">
+                     <ol class="carousel-indicators">
+                        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                        <li data-target="#myCarousel" data-slide-to="1"></li>
+                        <li data-target="#myCarousel" data-slide-to="2"></li>
+                        <li data-target="#myCarousel" data-slide-to="3"></li>
+                     </ol>
+                     <div class="carousel-inner">
+                        <div class="carousel-item active">
+                           <div class="container-fluid">
+                              <div class="row">
+                                 <div class="col-md-6">
+                                    <div class="banner_taital_main">
+                                       <h1 class="banner_taital" style="font-family: 'Bluffolk', cursive;font-size: clamp(2.4rem, 5vw, 4rem);line-height: 1.15;font-weight: 10;">Frank Rafael <br> Sánchez Monteza</h1>
+                                       <h3 class="banner_text" style="font-family: 'Georgia', serif;font-size: clamp(1.15rem, 2.2vw, 2rem);margin-top: 12px" data-es="Estudiante de Maestría en Ciencias Físicas &ndash; UPRM">Master's Student in Physical Sciences &ndash; UPRM</h3>
+                                       <p class="hero-focus" data-es="Investigo materiales nanofotónicos para láseres aleatorios y nanopartículas de óxidos metálicos.">I research nanophotonic materials for random lasers and metal-oxide nanoparticles.</p>                                    </div>
+                                 </div>
+                                 <div class="col-md-6">
+                                    <div class="social_icon">
+                                       <ul>
+                                          <li><a href="https://www.facebook.com/frank.sanchesmontesa" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                          <li><a href="https://www.youtube.com/@S.-K-logW" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+                                          <li><a href="https://www.linkedin.com/in/frank-r-sanchez-monteza-41bb55163/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                                          <li><a href="https://orcid.org/0000-0002-4278-1103" target="_blank" rel="noopener" aria-label="ORCID"><span class="orcid-id">iD</span></a></li>
+                                          <li><a href="contact.html" aria-label="Contact" data-es-aria-label="Contacto"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
+                                          <li><a href="https://www.instagram.com/_franksm/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+            </section>
+            <div class="container">
+               <div class="video_bt">
+                  <li class="play_icon"><a href="https://www.youtube.com/watch?v=JDglMK9sgIQ&list=RDJDglMK9sgIQ&start_radio=1" target="_blank" rel="noopener" aria-label="Watch the video on YouTube" data-es-aria-label="Ver el video en YouTube"><img src="images/play-icon.png" alt=""></a><span class="play-label" data-es="Ver video">Watch video</span></li>
+               </div>
             </div>
-            <div class="nw-show" id="escenas" role="group" aria-label="Animaciones de Newton" data-en-aria-label="Newton animations">
-               <div class="nw-stage-px"><div class="nw-px" role="img" aria-label="La manzana cae acelerando, le da en la cabeza y llega la idea." style="--w:128;--h:112;--f:8;background-image:url(animaciones-newton/newton-manzana-sprites.png)"></div></div>
-               <div class="nw-cap">
-                  <p class="nw-cap-text"><b>La manzana</b> <span>La manzana cae acelerando, le da en la cabeza y llega la idea.</span> <a href="cursos.html#i2">Movimiento y fuerzas</a></p>
-                  <div class="nw-cap-btns" hidden>
-                     <button type="button" data-go="-1" aria-label="Animación anterior" data-en-aria-label="Previous animation"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
-                     <button type="button" data-play><i class="fa fa-pause" aria-hidden="true"></i></button>
-                     <button type="button" data-go="1" aria-label="Animación siguiente" data-en-aria-label="Next animation"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+         </div>
+         <!-- banner section end -->
+      </div>
+      <!-- header section end -->
+      <!-- services section start -->
+      <div class="services_section layout_padding">
+         <div class="container">
+            <div class="row">
+               <div class="col-sm-12">
+                  <h2 class="services_taital" data-es="Mi <span class=&quot;portfolio_taital_1&quot;>Información</span>">My <span class="portfolio_taital_1">Information</span></h2>
+               </div>
+            </div>
+         </div>
+         <div class="container">
+            <div class="services_section_2">
+               <div class="row">
+                  <div class="col-lg-3 col-sm-6">
+                     <div class="box_main ">
+                        <div class="app_icon"><img src="images/icon-5.png" alt=""></div>
+                        <div class="app_icon_1"><a href="images/Frank_CV.pdf" target="_blank" rel="noopener" aria-label="My CV (PDF)" data-es-aria-label="Mi CV (PDF)"><img src="images/icon-1.png" alt=""></a></div>
+                        <h3 class="services_text" data-es="Mi CV">My CV</h3>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-sm-6">
+                     <div class="box_main ">
+                        <div class="app_icon"><img src="images/icon-2.png" alt=""></div>
+                        <div class="app_icon_1"><a href="https://ctivitae.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=261210" target="_blank" rel="noopener" aria-label="My CTI-Vitae profile" data-es-aria-label="Mi perfil de CTI-Vitae"><img src="images/icon-6.png" alt=""></a></div>
+                        <h3 class="services_text" data-es="Mi CTI-Vitae">My CTI-Vitae</h3>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-sm-6">
+                     <div class="box_main ">
+                        <div class="app_icon"><img src="images/icon-3.png" alt=""></div>
+                        <div class="app_icon_1"><a href="https://orcid.org/0000-0002-4278-1103" target="_blank" rel="noopener" aria-label="My ORCID profile" data-es-aria-label="Mi perfil de ORCID"><img src="images/icon-7.png" alt=""></a></div>
+                        <h3 class="services_text" data-es="Mi ORCID">My ORCID</h3>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-sm-6">
+                     <div class="box_main ">
+                        <div class="app_icon"><img src="images/icon-11.jpg" alt=""></div>
+                        <div class="app_icon_1"><a href="gallery.html" aria-label="My gallery" data-es-aria-label="Mi galería"><img src="images/icon-10.jpg" alt=""></a></div>
+                        <h3 class="services_text" data-es="Mi galería">My Gallery</h3>
+                     </div>
                   </div>
                </div>
-            </div>
-         </div>
-      </section>
-      <section class="nw-hero nw-topics-prism" id="temas">
-         <div class="container">
-            <h2 class="frsm-title" data-en="Choose &lt;span>your topic&lt;/span>">Elige <span>tu tema</span></h2>
-            <div class="nw-spectrum">
-               <div class="nw-ver" role="group" aria-label="Versión" data-en-aria-label="Version">
-                  <button type="button" data-set-ver="ing" data-en="Engineering">Ingeniería</button>
-                  <button type="button" data-set-ver="fis" data-en="Physics">Física</button>
-               </div>
-               <svg id="prisma" aria-hidden="true"></svg>
-               <nav aria-label="Áreas de la física" data-en-aria-label="Areas of physics">
-                  <ul data-for="ing">
-                     <li><a href="cursos.html#i1"><span data-en="Measurement and tools">Medición y herramientas</span><small data-en="Module 1">Módulo 1</small></a></li>
-                     <li><a href="cursos.html#i2"><span data-en="Mechanics">Mecánica</span><small data-en="Modules 2 to 4. First lesson available">Módulos 2 a 4. Primera lección disponible</small></a></li>
-                     <li><a href="cursos.html#i5"><span data-en="Fluids">Fluidos</span><small data-en="Module 5">Módulo 5</small></a></li>
-                     <li><a href="cursos.html#i6"><span data-en="Heat and thermodynamics">Calor y termodinámica</span><small data-en="Module 6">Módulo 6</small></a></li>
-                     <li><a href="cursos.html#i7"><span data-en="Waves and sound">Ondas y sonido</span><small data-en="Module 7">Módulo 7</small></a></li>
-                     <li><a href="cursos.html#i8"><span data-en="Electricity and magnetism">Electricidad y magnetismo</span><small data-en="Modules 8 and 9">Módulos 8 y 9</small></a></li>
-                     <li><a href="cursos.html#i10"><span data-en="Optics and modern physics">Óptica y física moderna</span><small data-en="Module 10">Módulo 10</small></a></li>
-                  </ul>
-                  <ul data-for="fis">
-                     <li><a href="cursos.html#f1"><span data-en="Foundations and methods">Fundamentos y métodos</span><small data-en="Modules 1 and 2">Módulos 1 y 2</small></a></li>
-                     <li><a href="cursos.html#f3"><span data-en="Mechanics">Mecánica</span><small data-en="Modules 3 to 5. First lesson available">Módulos 3 a 5. Primera lección disponible</small></a></li>
-                     <li><a href="cursos.html#f7"><span data-en="Electromagnetism and optics">Electromagnetismo y óptica</span><small data-en="Modules 7 to 9">Módulos 7 a 9</small></a></li>
-                     <li><a href="cursos.html#f6"><span data-en="Relativity, modern physics">Relatividad y física moderna</span><small data-en="Modules 6 and 10">Módulos 6 y 10</small></a></li>
-                     <li><a href="cursos.html#f11"><span data-en="Quantum mechanics">Mecánica cuántica</span><small data-en="Modules 11 and 12">Módulos 11 y 12</small></a></li>
-                     <li><a href="cursos.html#f13"><span data-en="Thermal and statistical">Termodinámica y estadística</span><small data-en="Modules 13 and 14">Módulos 13 y 14</small></a></li>
-                     <li><a href="cursos.html#f15"><span data-en="Matter, advanced topics">Materia y temas avanzados</span><small data-en="Modules 15 to 17">Módulos 15 a 17</small></a></li>
-                  </ul>
-               </nav>
-            </div>
-         </div>
-      </section>
-      <section class="nw-section nw-alt" id="versiones">
-         <div class="container">
-            <h2 class="frsm-title" data-en="What will &lt;span>you study?&lt;/span>">¿Qué vas <span>a estudiar?</span></h2>
-            <div class="nw-entries">
-               <div class="nw-entry lab-panel">
-                  <div class="nw-scene nw-still" aria-hidden="true"><div class="nw-px" style="--w:160;--h:76;--f:17;--at:15;background-image:url(animaciones-newton/newton-reaccion-sprites.png)"></div></div>
-                  <h3 data-en="Engineering">Ingeniería</h3>
-                  <p data-en="To calculate and apply.">Para calcular y aplicar.</p>
-                  <ul class="nw-plain"><li data-en="10 modules and 53 lessons, in the order of &lt;i>College Physics&lt;/i>">10 módulos y 53 lecciones, en el orden de <i>College Physics</i></li><li data-en="Uses vectors and single-variable calculus">Usa vectores y cálculo de una variable</li><li data-en="Each lesson ends with a design case">Cada lección cierra con un caso de diseño</li></ul>
-                  <a class="pub-btn" href="cursos.html" data-set-ver="ing" data-en="I study engineering">Estudio ingeniería</a>
-               </div>
-               <div class="nw-entry lab-panel">
-                  <div class="nw-scene nw-still" aria-hidden="true"><div class="nw-px" style="--w:128;--h:128;--f:19;--at:104;background-image:url(animaciones-newton/newton-orbita-sprites.png)"></div></div>
-                  <h3 data-en="Physics">Física</h3>
-                  <p data-en="To derive each law and understand how far it holds.">Para deducir y entender hasta dónde vale cada ley.</p>
-                  <ul class="nw-plain"><li data-en="17 modules and 126 lessons, up to quantum mechanics and solid state">17 módulos y 126 lecciones, hasta mecánica cuántica y estado sólido</li><li data-en="Uses vector calculus, differential equations and linear algebra">Usa cálculo vectorial, ecuaciones diferenciales y álgebra lineal</li><li data-en="Each lesson ends with a full derivation">Cada lección cierra con una deducción completa</li></ul>
-                  <a class="pub-btn" href="cursos.html" data-set-ver="fis" data-en="I study physics">Estudio física</a>
-               </div>
-               <div class="nw-entry lab-panel">
-                  <div class="nw-scene nw-still" aria-hidden="true"><div class="nw-px" style="--w:124;--h:104;--f:11;--at:25;background-image:url(animaciones-newton/newton-vacio-sprites.png)"></div></div>
-                  <h3 data-en="Labs">Laboratorios</h3>
-                  <p data-en="To reach the lab with the theory reviewed.">Para llegar al laboratorio con la teoría repasada.</p>
-                  <ul class="nw-plain"><li data-en="33 Physics I and II experiments">33 experimentos de Física I y II</li><li data-en="Follows the RUM manuals: FISI 3173 and FISI 3174">Sigue los manuales del RUM: FISI 3173 y FISI 3174</li><li data-en="Each experiment links to its theory">Cada experimento enlaza con su teoría</li></ul>
-                  <a class="pub-btn" href="laboratorios.html" data-en="See the labs">Ver los laboratorios</a>
-               </div>
-            </div>
-         </div>
-      </section>
-   </main>
-
-   <footer class="footer_section site-footer">
-      <div class="container">
-         <div class="sf-grid">
-            <div class="sf-col sf-about">
-               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
-               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
-            </div>
-            <div class="sf-col">
-               <h2 class="sf-h" data-en="Contents">Contenido</h2>
-               <ul class="sf-links">
-                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
-                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
-                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
-                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
-               </ul>
+               <div class="readmore_bt"><a href="service.html" data-es="Leer más">Read More</a></div>
             </div>
          </div>
       </div>
-   </footer>
-   <div class="copyright_section">
-      <div class="container">
-         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      <!-- services section end -->
+      <!-- latest publication start -->
+      <section class="frsm-section" style="padding-bottom: 90px;">
+         <div class="container">
+            <h2 class="frsm-title" data-es="Última <span>publicación</span>">Latest <span>Publication</span></h2>
+            <div class="frsm-teaser" style="margin-top: 36px;">
+               <div>
+                  <div class="tag">Chemical Engineering Transactions &middot; Vol. 123 &middot; 2026</div>
+                  <h3>Physical Properties of Mn<sub>3</sub>O<sub>4</sub> Nanoparticles One-Step Synthesized at Room Temperature and Short Time</h3>
+                  <p>Sánchez-Monteza F.R., Jáuregui-Rosas S.R., Soledad Flores O.V. &middot; DOI: 10.3303/CET26123007</p>
+               </div>
+               <a class="pub-btn" href="publications.html"><i class="fa fa-file-text-o" aria-hidden="true"></i> <span data-es="Ver">View</span></a>
+            </div>
+         </div>
+      </section>
+      <!-- latest publication end -->
+      <!-- virtual lab teaser start -->
+      <section class="frsm-section frsm-alt" style="padding-bottom: 90px;">
+         <div class="container">
+            <h2 class="frsm-title" data-es="Laboratorio <span>virtual</span>">Virtual <span>Lab</span></h2>
+            <p class="frsm-lead" data-es="Herramientas interactivas que puedes usar desde el navegador: análisis de datos, estructuras, síntesis y lecciones.">Interactive tools you can use in your browser: data analysis, structures, synthesis and lessons.</p>
+            <div class="lab-jump">
+               <a href="lab-scherrer.html" class="lab-jump-card">
+                  <span class="frsm-icon"><i class="fa fa-crosshairs" aria-hidden="true"></i></span>
+                  <span><b data-es="Calculadora de Scherrer">Scherrer calculator</b>
+                  <small data-es="Tamaño de cristalito a partir de tus picos de XRD">Crystallite size from your XRD peaks</small></span>
+               </a>
+               <a href="lab-tauc.html" class="lab-jump-card">
+                  <span class="frsm-icon"><i class="fa fa-sun-o" aria-hidden="true"></i></span>
+                  <span><b data-es="Band gap (Tauc)">Band gap (Tauc)</b>
+                  <small data-es="Desde absorbancia o reflectancia UV-Vis">From UV-Vis absorbance or reflectance</small></span>
+               </a>
+               <a href="lab-estructuras.html" class="lab-jump-card">
+                  <span class="frsm-icon"><i class="fa fa-dot-circle-o" aria-hidden="true"></i></span>
+                  <span><b data-es="Estructuras 3D y DRX">3D structures &amp; XRD</b>
+                  <small data-es="Explora 11 estructuras y su difractograma simulado">Explore 11 structures and their simulated XRD</small></span>
+               </a>
+            </div>
+            <div class="frsm-cta"><a class="pub-btn" href="lab.html"><i class="fa fa-th" aria-hidden="true"></i> <span data-es="Ver las 8 herramientas">See all 8 tools</span></a></div>
+         </div>
+      </section>
+      <!-- virtual lab teaser end -->
+      <!-- blog section start -->
+      <div class="blog_section layout_padding">
+         <div class="container">
+            <div class="row">
+               <div class="col-sm-12">
+                  <h2 class="blog_taital" data-es="Mi <span class=&quot;blog_taital_1&quot;>Blog</span>">My <span class="blog_taital_1">Blog</span></h2>
+                  <p class="blog_text" data-es="Conceptos e ideas sobre física y nanomateriales">Concepts and ideas about physics and nanomaterials</p>
+               </div>
+            </div>
+         </div>
+         <div class="blog_section_2">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-4">
+                     <div class="blog_box">
+                        <div class="blog_img_2">
+                           <h4 class="date_text">Feb 03</h4>
+                           <h4 class="prep_text" data-en="Nanomaterials">Nanomateriales</h4>
+                        </div>
+                        <p class="lorem_text" data-en="Materials with at least one dimension between 1 and 100 nm, whose properties change because of quantum confinement and the large fraction of atoms at the surface.">Materiales con al menos una dimensión entre 1 y 100 nm, cuyas propiedades cambian por el confinamiento cuántico y la gran proporción de átomos en la superficie.</p>
+                     </div>
+                  </div>
+                  <div class="col-md-4">
+                     <div class="blog_box">
+                        <div class="blog_img">
+                           <h4 class="date_text">Feb 04</h4>
+                           <h4 class="prep_text" data-en="Fullerenes">Fullerenos</h4>
+                        </div>
+                        <p class="lorem_text" data-en="Carbon allotropes with closed structures made of five- and six-membered rings. The best known is C₆₀, shaped like a soccer ball.">Alótropos del carbono con estructuras cerradas de anillos de cinco y seis átomos. El más conocido es el C₆₀, con forma de balón de fútbol.</p>
+                     </div>
+                  </div>
+                  <div class="col-md-4">
+                     <div class="blog_box">
+                        <div class="blog_box_3">
+                           <div class="blog_img_3">
+                              <h4 class="date_text">Feb 04</h4>
+                              <h4 class="prep_text" data-es="Puntos cuánticos">Quantum Dots</h4>
+                           </div>
+                           <p class="lorem_text" data-en="A 1&ndash;10 nm semiconductor nanoparticle in which electrons are confined in all three dimensions, giving discrete energy levels.">Nanopartícula semiconductora de 1 a 10 nm en la que los electrones están confinados en las tres dimensiones, con niveles de energía discretos.</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="readmore_bt_1"><a href="blog.html" data-es="Leer más">Read More</a></div>
+            </div>
+         </div>
       </div>
-   </div>
-
-   <script src="js/jquery.min.js"></script>
-   <script src="js/bootstrap.bundle.min.js"></script>
-   <script src="js/i18n.js?v=1.4"></script>
-   <script src="js/frsm.js?v=1.4"></script>
-   <script src="js/newtonia.js?v=1.4"></script>
-</body>
+      <!-- blog section end -->
+      <!-- contact: the form lives on contact.html (2.0.13); the home page keeps this call to action -->
+      <!-- project box section start -->
+      <div class="project_box">
+         <div class="container">
+            <div class="project_main">
+               <h2 class="hire_text" data-es="Colaboremos en tu investigación">Let's collaborate on your research</h2>
+               <div class="callnow_bt"><a href="contact.html" data-es="Contáctame">Contact Me</a></div>
+            </div>
+         </div>
+      </div>
+      <!-- project box section end -->
+      <!-- footer section start -->
+      <footer class="footer_section site-footer">
+         <div class="container">
+            <div class="sf-grid">
+               <div class="sf-col sf-about">
+                  <a href="index.html" class="sf-logo"><img src="images/logo3.png" alt="FRSM - Home"></a>
+                  <p data-es="Física de materiales y nanofotónica. Estudiante de Maestría en Ciencias Físicas en la Universidad de Puerto Rico, Recinto de Mayagüez.">Materials physics and nanophotonics. Master's student in Physical Sciences at the University of Puerto Rico, Mayagüez Campus.</p>
+               </div>
+               <div class="sf-col">
+                  <h2 class="sf-h" data-es="Contacto">Contact</h2>
+                  <p class="sf-place"><i class="fa fa-map-marker" aria-hidden="true"></i> <span>Mayagüez, Puerto Rico</span></p>
+                  <p class="sf-place"><i class="fa fa-book" aria-hidden="true"></i> <span data-es="Universidad de Puerto Rico, Mayagüez">University of Puerto Rico, Mayagüez</span></p>
+                  <a href="contact.html" class="sf-btn"><i class="fa fa-envelope" aria-hidden="true"></i> <span data-es="Escríbeme">Write to me</span></a>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- footer section end -->
+      <!-- copyright section start -->
+      <div class="copyright_section">
+         <div class="container">
+            <p class="copyright_text" data-es="&copy; 2026 Frank R. Sánchez-Monteza. Adaptado de <a href=&quot;https://html.design&quot;>Free Html Templates</a> &middot; Distribución de <a href=&quot;https://themewagon.com&quot;>ThemeWagon</a>">&copy; 2026 Frank R. Sánchez-Monteza. Adapted from <a href="https://html.design">Free Html Templates</a> &middot; Distribution by <a href="https://themewagon.com">ThemeWagon</a></p>
+         </div>
+      </div>
+      <!-- copyright section end -->
+      <!-- Javascript files-->
+      <script src="js/jquery.min.js"></script>
+      <script src="js/popper.min.js"></script>
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/jquery-3.0.0.min.js"></script>
+      <script src="js/plugin.js"></script>
+      <!-- sidebar -->
+      <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+      <script src="js/custom.js"></script>
+      <script src="js/i18n.js"></script>
+      <script src="js/frsm.js"></script>
+      <script>
+         $('#myCarousel').carousel({
+            interval: false
+         });
+         
+         //scroll slides on swipe for touch enabled devices
+         
+         $("#myCarousel").on("touchstart", function(event){
+         
+            var yClick = event.originalEvent.touches[0].pageY;
+            $(this).one("touchmove", function(event){
+         
+                var yMove = event.originalEvent.touches[0].pageY;
+                if( Math.floor(yClick - yMove) > 1 ){
+                    $(".carousel").carousel('next');
+                }
+                else if( Math.floor(yClick - yMove) < -1 ){
+                    $(".carousel").carousel('prev');
+                }
+            });
+            $(".carousel").on("touchend", function(){
+                $(this).off("touchmove");
+            });
+         });
+      </script>
+   </body>
 </html>
