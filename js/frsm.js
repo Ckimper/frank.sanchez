@@ -7,7 +7,7 @@
    https://franksm.goatcounter.com, write 'franksm').
    Leave it empty ('') to disable the counter.
    ===================================================================== */
-var GOATCOUNTER_CODE = '';
+var GOATCOUNTER_CODE = 'franksm';
 
 (function () {
    'use strict';
@@ -54,11 +54,11 @@ var GOATCOUNTER_CODE = '';
 
    /* Mark the current page in the menu */
    var page = location.pathname.split('/').pop() || 'index.html';
-   var inside = /^mecanica.*\.html$/.test(page); if (inside) page = 'cursos.html';   /* modules and lessons belong to Courses */
+   if (/^lab-.*\.html$/.test(page)) page = 'lab.html';   /* every lab tool belongs to the Lab menu item */
    document.querySelectorAll('.navbar-nav .nav-link').forEach(function (a) {
       if (a.getAttribute('href') === page) {
          a.classList.add('active');
-         a.setAttribute('aria-current', inside ? 'true' : 'page');
+         a.setAttribute('aria-current', 'page');
       }
    });
 
@@ -123,6 +123,44 @@ var GOATCOUNTER_CODE = '';
       if (window.frsmI18n) window.frsmI18n.onChange(label);
       document.body.insertBefore(skip, document.body.firstChild);
    })();
+
+   /* Scroll animations: content blocks fade and slide in as they come into
+      view; items of the same group (cards, steps…) arrive one after another.
+      Skipped when the visitor asked the system for reduced motion. */
+   var REVEAL = [
+      '.frsm-title', '.frsm-lead', '.frsm-sub', '.about-sub', '.lab-hub-title',
+      '.services_taital', '.portfolio_taital', '.services_section_2 .row > div', '.readmore_bt', '.seemore_bt',
+      '.portfolio_section_2 .row > div', '.container_main', '.blog_box',
+      '.lab-tool', '.lab-jump-card', '.lab-panel', '.lab-back',
+      '.frsm-card', '.post-card', '.pub-card', '.frsm-grid > *', '.frsm-step', '.frsm-stat',
+      '.tl-item', '.scale-item', '.did-you-know', '.frsm-note', '.frsm-cta',
+      '.pano-h', '.pano-lead', '.pano-frame', '.pano-info', '.sf-col', '.poster-card'
+   ].join(',');
+   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+   if ('IntersectionObserver' in window && !reduce && !isHome) {
+      var items = [];
+      /* document order: a block is skipped when an ancestor already animates,
+         and nothing inside the fixed menus, a game board or a hidden article */
+      document.querySelectorAll(REVEAL).forEach(function (el) {
+         if (el.closest('.lab-top, .game-stage, .post-full, .modal') || el.parentNode.closest('.reveal')) return;
+         /* 2.0.13: what is already on screen when the page opens shows at once;
+            only content further down animates in */
+         var rr = el.getBoundingClientRect();
+         if (rr.top < window.innerHeight && rr.bottom > 0) return;
+         items.push(el);
+         el.classList.add('reveal');
+      });
+      var io = new IntersectionObserver(function (entries) {
+         var n = 0;   /* blocks that appear together arrive one after another */
+         entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            en.target.style.setProperty('--reveal-delay', Math.min(n++, 6) * 90 + 'ms');
+            en.target.classList.add('is-in');
+            io.unobserve(en.target);
+         });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      items.forEach(function (el) { io.observe(el); });
+   }
 
    /* 2.0.15 · Gallery filters: buttons with data-filter show the elements whose
       data-group matches ("all" shows everything); each button shows its photo count */

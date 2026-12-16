@@ -16,14 +16,14 @@
 (function () {
    'use strict';
 
-   var KEY = 'newtonia-lang';
+   var KEY = 'frsm-lang';
    var ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
    var root = document.documentElement;
    var listeners = [];
 
    function detect() {
       try { var s = localStorage.getItem(KEY); if (s === 'es' || s === 'en') return s; } catch (e) {}
-      return /^en\b/i.test(navigator.language || '') ? 'en' : 'es';   /* Newtonia: Spanish first */
+      return /^es\b/i.test(navigator.language || '') ? 'es' : 'en';
    }
 
    var lang = root.getAttribute('data-lang') || detect();
